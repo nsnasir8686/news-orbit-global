@@ -2,6 +2,42 @@
  "site": "News Orbit Global",
  "articles": [
   {
+   "slug": "us-supreme-court-ten-commandments-schools",
+   "headline": "US Supreme Court Lets Ten Commandments School Laws Stand",
+   "category": "World",
+   "date": "Tuesday, December 15, 2026",
+   "image": "images/us-supreme-court-ten-commandments-schools.jpg",
+   "summary": "The US Supreme Court has declined to hear appeals over Texas and Louisiana laws mandating display of the Ten Commandments in public schools, leaving the requirements in place without setting a nationwide precedent.",
+   "body": [
+    "The United States Supreme Court has declined to take up appeals over laws mandating the display of the Ten Commandments in public schools in Texas and Louisiana. The court said on Monday it would not hear the appeals, without offering any details, and it was unclear whether any of the nine justices dissented.",
+    "The decision leaves the display requirements in place in both states for now. But legal scholars noted that no nationwide precedent was set on Monday, because the appeals arrived at preliminary stages of the legal battles. The full cases could still work their way up to the high court, which is likely to take up the issue again.",
+    "At the heart of the case is whether mandating a biblical display in public schools violates the separation of church and state in the US Constitution. The First Amendment’s Establishment Clause reads that Congress “shall make no law respecting an establishment of religion”, a line many legal scholars have long interpreted as prohibiting the imposition of religion through government institutions such as public schools.",
+    "In the 1980 decision Stone v Graham, the Supreme Court struck down a Kentucky law that also required schools to display the Ten Commandments, which feature prominently in Jewish, Islamic and Christian teachings. “We conclude that Kentucky’s statute requiring the posting of the Ten Commandments in public school rooms has no secular legislative purpose, and is therefore unconstitutional,” the court ruled at the time.",
+    "The current Supreme Court, however, has a six-to-three conservative supermajority and has favoured arguments challenging traditional interpretations of the Establishment Clause. In 2022, it ruled that a Christian coach at a public high school could lead prayers at school without violating the rights of students who did not want to participate.",
+    "Monday’s case stems from a growing trend among Republican-led states to legally require display of texts like the Ten Commandments. Louisiana passed its law in 2024 requiring display in most public schools, and Texas followed the next year. Proponents argue the texts form the foundation of US culture, and Governor Greg Abbott said after signing Texas’s law in 2025: “Faith and freedom are the foundation of our nation.”",
+    "Families challenging the laws, assisted by the American Civil Liberties Union and Americans United for Separation of Church and State, argue the measures impose largely Christian teachings on children. “We are devastated that the Supreme Court will not hear our case,” Texas rabbi and plaintiff Mara Nathan said through the ACLU, adding that government has no business usurping the right of parents and faith communities to instill religious beliefs in their children.",
+    "Earlier this year, the New Orleans-based 5th US Circuit Court of Appeals allowed both states’ laws to stand in separate rulings. Texas will also see a major leadership change in January, when Democratic leaders including a governor and attorney general take office. Incoming Attorney General Nathan Johnson has said he would not oppose a challenge to the display law, which he believes is unconstitutional, meaning the dispute may well return to court."
+   ]
+  },
+  {
+   "slug": "cyprus-crypto-scam-48-million-2600-victims",
+   "headline": "Cyprus Raid Breaks €48 Million Crypto Scam With 2,600 Victims",
+   "category": "World",
+   "date": "Tuesday, December 15, 2026",
+   "image": "images/cyprus-crypto-scam-48-million-2600-victims.jpg",
+   "summary": "A Europe-wide cryptocurrency investment scam has been broken up after an operation in Cyprus, with French prosecutors saying 2,600 victims have been identified across Europe and losses are estimated at 48 million euros.",
+   "body": [
+    "A massive Europe-wide cryptocurrency investment scam has been broken up following an operation in Cyprus earlier this month, French authorities announced on Monday. Prosecutors in France said 2,600 victims have so far been identified across Europe, with total losses estimated at 48 million euros, or about $51.6 million.",
+    "Of those victims, 600 were in France, losing about 11 million euros, according to the public prosecutor’s office in the eastern French city of Troyes. The office worked with Cypriot authorities as well as the European Union agencies Eurojust, which coordinates cross-border judicial cooperation, and Europol, the EU police agency.",
+    "Prosecutor Isabelle Verissimo said in a statement that her office opened an investigation in the summer of 2025 after receiving around a dozen complaints. Initial inquiries revealed that funds were being fraudulently siphoned off through several fake investment platforms and Polish shell companies whose directors were primarily Cypriot nationals.",
+    "The investigation led to operations carried out between December 3 and December 8 in Nicosia, the Cypriot capital, and Limassol, a major port city. Those operations resulted in precautionary criminal seizures valued at between 5.6 million and 6.8 million euros, consisting of luxury goods and bank accounts, the Troyes prosecutor’s office said.",
+    "Around 15 people have been questioned in connection with the case, although none have been arrested so far, Verissimo told the AFP news agency. That means that while the network’s structure has been dismantled and assets seized, the legal process against those allegedly behind the scheme is still at an early stage and the investigation remains ongoing.",
+    "The crackdown comes amid heightened scrutiny of digital-asset crime across Europe and globally. Blockchain intelligence firm TRM Labs has reported that cybercriminals stole $2.87 billion in cryptocurrency assets in nearly 150 incidents in 2025, underlining how fake platforms promising high returns continue to trap retail investors.",
+    "Authorities are still assessing the full scope of the network, and the number of victims and total losses could rise. How much of the seized money and luxury assets can eventually be returned to victims will depend on the investigation and court proceedings in the countries involved.",
+    "The case also shows how crypto investment fraud no longer stays within one country: fake platforms, shell companies registered abroad and operators based in a third country are combined into a single structure that is hard for any one police force to dismantle alone, which is why France, Cyprus, Eurojust and Europol had to work together. For victims, the biggest question now is recovery of their money; the seized assets are worth far less than the total losses, so full repayment may prove difficult."
+   ]
+  },
+  {
    "slug": "qatar-pm-g20-investor-mediator-pledge",
    "headline": "Qatar Vows to Stay a Global Investor and Mediator at G20",
    "category": "World",
