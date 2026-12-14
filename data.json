@@ -2,6 +2,24 @@
  "site": "News Orbit Global",
  "articles": [
   {
+   "slug": "finland-president-ai-catastrophe-warning-g20",
+   "headline": "Finland's President Warns of 'AI Catastrophe' Within Six Months at G20",
+   "category": "Technology",
+   "date": "Tuesday, December 15, 2026",
+   "image": "images/finland-president-ai-catastrophe-warning-g20.jpg",
+   "summary": "At the opening session of the G20 summit in Doral, Florida, Finland's President Alexander Stubb warned that an 'AI catastrophe in one form or another' could arrive within the next six months, driven by rogue AI agents and rampant frontier models.",
+   "body": [
+    "Finland's President Alexander Stubb has warned world leaders that an artificial intelligence catastrophe could strike within the next six months. Speaking on Monday, December 14, at the opening session of the Group of 20 summit in Doral, Florida, Stubb said he foresees 'an AI catastrophe in one form or another' in that time frame. 'We just don't know what it's going to be,' he told fellow leaders, in remarks that immediately put AI safety at the centre of the summit's first day.",
+    "Stubb pointed to possible threats from 'rogue AI agents' — automated systems that slip beyond human control — and from 'rampant frontier models', the most powerful and fast-advancing AI systems now being built. He did not cite specifics to explain how he arrived at the six-month timeline. Even without that detail, his warning stood out because it came not from a campaigner or a technology critic, but from a head of state speaking inside the leaders' own opening session.",
+    "The Finnish president was not arguing against AI itself. 'We have to be realistic: artificial intelligence has a lot of upsides,' he said, pointing to science, medicine and climate change as areas where the technology can be used for good. But, he added, 'there are also threats.' Stubb described AI as the most consequential technology in the history of mankind, and said how governments navigate it will determine what the world looks like in 10, 20, 30 and 40 years.",
+    "This year's G20 summit is being held over two days at President Donald Trump's golf club in the Miami area, with AI governance expected to feature prominently in the talks. At last year's summit in South Africa, which Trump and his administration boycotted, AI formed part of a broader agenda alongside climate change and sovereign debt, rather than serving as a centrepiece. This time, within hours of the first session, leaders from Finland to the United Kingdom to Russia had raised the alarm about controlling the technology's rapid development.",
+    "British Prime Minister Andy Burnham told attendees that AI will sit at the top of the United Kingdom's agenda when it takes over the G20 presidency next year. 'We want to promote an AI for good approach … and we want to capture all of the incredible gains that it can make for humanity,' he said. 'What could risk those gains, though, is a loss of public trust arising from a catastrophic event. And we all know that is a growing concern amongst many across the world.'",
+    "Burnham pledged that London will build on the guardrails the Trump administration proposed earlier this year, seeking 'to pioneer the concept of trusted AI'. The goal, he said, is that by the time G20 leaders gather in Manchester next year, they could sign a global pact on AI. That would turn this year's warnings into a formal international agreement, if governments with very different approaches to technology can find common ground.",
+    "Other leaders echoed the concern in their own ways. Singapore's Prime Minister Lawrence Wong said AI 'has made it easier to do many things, but it has also changed the cyber threat environment for all of us.' In a virtual message, Russian President Vladimir Putin emphasised that the world must keep 'strict control' over AI, especially in the military sphere. Chinese President Xi Jinping urged G20 nations to 'diffuse risks' from emerging technologies as worries over AI safety grow.",
+    "The warnings came even as Trump talked about the importance of being first in the AI race, while other countries pressed for a more measured approach. Experts have long warned that, without regulation, the technology could escape human control and pose dire risks to humanity. What happens next in Doral will show whether the early consensus on guardrails produces any joint commitment — and whether Stubb's six-month warning pushes leaders to act before, rather than after, a catastrophic event."
+   ]
+  },
+  {
    "slug": "us-india-trade-deal-g20-500-billion",
    "headline": "US and India Sign Trade Deal at G20, $500 Billion in Purchases Over Five Years",
    "category": "Business",
