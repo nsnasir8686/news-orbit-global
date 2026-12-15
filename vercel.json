@@ -3,7 +3,7 @@
   "rewrites": [
     {
       "source": "/news/:slug",
-      "destination": "/news-:slug.html"
+      "destination": "/news-:slug"
     },
     {
       "source": "/images/:file",
