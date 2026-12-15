@@ -2,6 +2,22 @@
  "site": "News Orbit Global",
  "articles": [
   {
+   "slug": "openai-skydive-voice-control-computer",
+   "headline": "OpenAI Launches Skydive to Control Your Computer by Voice",
+   "category": "Technology",
+   "date": "Tuesday, December 15, 2026",
+   "image": "images/openai-skydive-voice-control-computer.jpg",
+   "summary": "OpenAI has launched Skydive, a new interface that lets users control their computer in real time using only their voice, which the ChatGPT maker says works more than 10 times faster than its existing computer-use tools.",
+   "body": [
+    "OpenAI, the maker of ChatGPT, has launched a new interface that promises to let users control their computer in real time using only their voice. The tool, called Skydive, was announced on Monday alongside a video demonstration showing it opening emails, rescheduling appointments and designing 3D models, all from spoken instructions. Al Jazeera reported the launch, and technology outlets including TechCrunch and MacRumors confirmed the details.",
+    "OpenAI says Skydive works more than 10 times faster than ChatGPT's existing computer-use capabilities by turning, in its words, 'words into actions'. 'You can watch what it's doing, give feedback, and change direction as you go. When using Skydive with your voice, you can perform any task on your computer just by talking to it,' the company said in its announcement. 'Skydive's speed lets you work at the pace of your ideas. You make the creative decisions while Skydive handles the execution.'",
+    "According to technology reports, Skydive watches a live video feed of the screen so it can navigate apps and files, click and type as the user speaks. It will often start on the first step of a task before the user has finished describing it, and users can switch between voice and text in the same session. Moving the mouse overrides the tool, and it can be stopped with an on-screen button or by pressing Escape twice. OpenAI says Skydive does not save screen images, video or audio, and does not plan to train its models on that data.",
+    "The feature is not for everyone yet. It is currently available through the ChatGPT desktop app for macOS, with a Windows version in the works. Access is limited to ChatGPT Pro users outside the European Economic Area, the United Kingdom and Switzerland, and to all Business Premium users globally; Free, Go and Plus users cannot use it for now. TechCrunch reported that Skydive is compute-intensive to run, so usage time is limited depending on the subscription plan.",
+    "The announcement comes days after the launch of GPT-6.3 Astra, OpenAI's latest flagship model. After bringing AI to the masses with ChatGPT in 2022, the San Francisco-based company has been battling to keep pace with its chief rival Anthropic, maker of the Claude family of models. Anthropic, founded by former OpenAI employees in 2021, debuted on the US stock market last month at a valuation of roughly $1.5 trillion, in what was described as the biggest initial public offering of all time. OpenAI is preparing to go public itself but has not outlined a timetable; in March it announced a deal to raise $122 billion from investors at a valuation of $852 billion.",
+    "Analysts say tools like Skydive could change how people use computers, particularly for users who find typing difficult. But questions remain over cost, privacy and the risk of an AI carrying out an unwanted action from a misunderstood instruction. OpenAI says a new safety system has been built for the real-time nature of the tool, pausing before sensitive actions so users can review them. Attention now turns to when the Windows version arrives and whether the feature reaches ordinary subscribers."
+   ]
+  },
+  {
    "slug": "bangladesh-freedom-fighter-definition-associate-category",
    "headline": "Bangladesh to Drop 'Associate' Category for Freedom Fighters",
    "category": "Bangladesh",
