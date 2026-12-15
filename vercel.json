@@ -1,1 +1,13 @@
-{"cleanUrls": true}
+{
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/news/:slug",
+      "destination": "/news-:slug.html"
+    },
+    {
+      "source": "/images/:file",
+      "destination": "/images-:file"
+    }
+  ]
+}
