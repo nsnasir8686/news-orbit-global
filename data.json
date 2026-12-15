@@ -2,6 +2,22 @@
  "site": "News Orbit Global",
  "articles": [
   {
+   "slug": "south-korea-free-ai-for-all-launch",
+   "headline": "South Korea Launches Free 'AI for All' to Rival ChatGPT",
+   "category": "Technology",
+   "date": "Tuesday, December 15, 2026",
+   "image": "images/south-korea-free-ai-for-all-launch.jpg",
+   "summary": "South Korea has switched on a free, government-backed artificial intelligence service called 'AI for All', pitching it as a homegrown alternative to foreign services such as OpenAI's ChatGPT. The service, built entirely on domestic AI models, became available to the public on Tuesday morning.",
+   "body": [
+    "South Korea has launched a free, government-backed artificial intelligence service in a direct challenge to foreign AI giants such as OpenAI's ChatGPT and Google's Gemini. Dubbed 'AI for All', the service was unveiled by the science ministry at an event in Seoul on Monday and became available to the public from 10am local time on Tuesday, Reuters and other international outlets reported.",
+    "The government is rolling out the service together with telecom companies SK Telecom and KT and tech firm Kakao, and crucially, it runs only on domestically developed AI models. Kakao's service is built on its own Kanana model together with LG AI Research's EXAONE model, while KT offers specialised agents in seven areas, including real estate, finance, welfare and public administration. Experts say the nationwide scope of the service, and its use of only domestic models, appears to be unique in the world.",
+    "People can access the assistants through apps and websites, and some services are also available by phone, text message, online messenger and even television. The AI provides real-time information such as stock prices and location-based recommendations, and connects to public services to tell users which government benefits they qualify for and help them apply. SK Telecom's agent can make phone calls, obtain public certificates and book high-speed train tickets on a user's behalf, subject to their approval and identity checks.",
+    "The launch comes as South Korea ranks among the world's largest users of paid AI services. OpenAI said in November that the country is one of the top five markets globally for paid ChatGPT Pro subscribers. Seoul's bet is that a homegrown alternative can reduce dependence on foreign platforms and keep citizens' data inside the country. Science Minister Bae Kyung-hoon told a cabinet meeting this month that the service had reached a capability of almost 90 percent of the performance of paid foreign AI services, though he did not name the services used for comparison or the criteria applied.",
+    "Independent benchmarks paint a more modest picture. Artificial Analysis, an AI model benchmarking platform, scores the models behind 'AI for All' between 8 and 11 on its intelligence index, compared with 65 for the top-ranked Anthropic model as of Monday. That suggests the Korean models still trail the leading foreign systems by a wide margin in raw capability. Even so, the government is treating the project as a long-term investment: about 250 billion won, roughly $189 million, has been earmarked for the service in the 2027 budget, including about 170 billion won for computing resources such as graphics processing units.",
+    "A 16-day public trial running from December 15 to 30 will collect feedback on accuracy, bias and safety while authorities test the system for vulnerabilities. President Lee Jae Myung floated the idea of 'data dividends' for users at a cabinet meeting on December 1, but the science minister said tokens, mileage or vouchers would only be considered after 2028, once the services move to paid or more advanced tiers. The big question now is whether a free but less powerful homegrown assistant can win over Korean users who are already heavy subscribers to foreign AI services, and whether other countries will follow Seoul's model of state-backed AI for everyone."
+   ]
+  },
+  {
    "slug": "howe-police-department-resigns-taser-70-year-old",
    "headline": "Entire US Police Department Resigns After Officer Tasered 70-Year-Old Woman",
    "category": "World",
