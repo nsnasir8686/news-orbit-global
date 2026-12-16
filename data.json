@@ -2,6 +2,27 @@
  "site": "News Orbit Global",
  "articles": [
   {
+   "headline": "EU Proposes Ban on AI Firing Workers, Says Job Decisions Must Stay in Human Hands",
+   "category": "World",
+   "slug": "eu-ai-firing-ban-quality-jobs-act",
+   "date": "Wednesday, December 16, 2026",
+   "image": "images/eu-ai-firing-ban-quality-jobs-act.jpg",
+   "summary": "The European Commission has proposed banning companies from using AI or algorithms to fire and discipline employees, alongside an EU-wide right for workers to disconnect outside working hours.",
+   "body": [
+    "Workers in the European Union could soon be protected from artificial intelligence being used to make decisions about their employment, after the European Commission unveiled a proposal that would ban companies from using AI or algorithms to fire and discipline employees. Al Jazeera English reported the proposal on Tuesday, and Moneycontrol and AFP reporting confirmed the same details.",
+    "The plan is intended to strengthen workers' rights as workplaces evolve. Employees across the bloc would also gain a right to disconnect from their jobs outside working hours, a measure aimed at protecting personal time in an era of constant digital contact.",
+    "EU jobs chief Roxana Minzatu summed up the thinking behind the proposal in a statement: 'The world of work has changed. Our rules must keep pace. Decisions about people's jobs must remain in human hands.' The message is that technology may assist managers, but decisions with life-changing consequences for workers should not be delegated to software alone.",
+    "Under the new rules, workers would have the right to demand that their employers explain how major decisions were made using AI, and to seek a human review of those decisions. According to EU officials, the decisions covered would include temporary suspensions, fines or transfers to other positions, but not warnings.",
+    "The protections would not be limited to individual cases. Workers' representatives would also be able to demand a review where there are repeated complaints, creating a route to challenge an algorithmic system that keeps producing disputed outcomes across a workforce.",
+    "The Commission also wants to prohibit employers from using AI to process employees' brain data, or to predict how individual workers might behave or exercise their rights. That part of the proposal targets some of the most intrusive forms of workplace monitoring now becoming technically possible.",
+    "The scale of the issue is large. Around 48 million workers in the 27-country bloc are estimated to be subject to intensive algorithmic management, which includes automated systems that monitor work and assign work using AI or other technology, the EU said.",
+    "Europe already has sweeping AI and data protection rules, but Brussels said those laws did not fully address workplace-related matters. The new proposal is therefore designed to fill gaps around dismissal, discipline, brain data and behaviour prediction that existing legislation does not cover in enough detail.",
+    "The right to disconnect is another central element. The Commission is seeking to enshrine in law the right to disconnect outside working hours, noting that more than one in five employees are contacted several times a month during their time off.",
+    "The proposal, called the Quality Jobs Act, is not yet law. It requires the approval of the European Parliament and EU member states. Once the legislation enters into force, the bloc's 27 member states would have two years to incorporate the provisions into national law, so implementation across Europe would take time even after approval.",
+    "If adopted, the rules would draw a clear line around AI in the workplace: companies could continue using automated tools, but firing and significant discipline would have to remain human decisions, workers could demand explanations and human review, and time away from work would receive stronger legal protection."
+   ]
+  },
+  {
    "headline": "G20 Adopts 'Doral Declaration' With No Mention of Ukraine War; Brazil Declines to Sign",
    "category": "World",
    "slug": "g20-doral-declaration-ukraine-ai-energy",
