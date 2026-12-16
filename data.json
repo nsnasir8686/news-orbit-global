@@ -2,6 +2,23 @@
  "site": "News Orbit Global",
  "articles": [
   {
+   "headline": "AI Used to Lure Foreign Men Into Russia's War, Tech Firms Say",
+   "category": "World",
+   "slug": "russia-ai-recruitment-foreign-fighters-ukraine-skala",
+   "date": "Wednesday, December 16, 2026",
+   "image": "images/russia-ai-recruitment-foreign-fighters-ukraine-skala.jpg",
+   "summary": "Anthropic, OpenAI and Meta say a Moscow-based network used their AI services and social media to lure economically vulnerable job seekers in at least 20 countries into fighting for Russia in Ukraine with deceptive job offers.",
+   "body": [
+    "Three US technology companies — Anthropic, OpenAI and Meta — say they have disrupted a coordinated campaign that used artificial intelligence to dupe foreign nationals into fighting for Russia in its war on Ukraine. In reports released simultaneously on Tuesday, the companies said a Russia-based network used their services to promote job postings aimed at luring military-aged men into joining the war. Al Jazeera English reported the disclosure, and Reuters and Anadolu Agency carried matching accounts.",
+    "The companies attributed the operation to SKALA Technologies, a Moscow-registered software company. Anthropic said a team of at least 52 people ran the recruitment infrastructure, while OpenAI said the network relied on more than 60 digital platforms and multiple AI models. OpenAI called it the most technically complex cross-platform set-up by a deceptive operation it has seen to date.",
+    "The campaign targeted economically vulnerable job seekers in low-income countries across Africa, Asia and South America, reaching at least 20 countries including Zimbabwe, Eswatini, the Democratic Republic of the Congo, Botswana and Ecuador. The adverts promised noncombat roles such as drivers and technicians, one-time payments of up to $18,000, monthly salaries of $2,500 to $3,000, paid flights and visas, and a path to Russian citizenship.",
+    "The offers were deceptive, the companies said. Anthropic said records it reviewed showed the operation never intended to make the one-time payment in full, and recruits were meant to be enlisted as frontline soldiers when they arrived in Russia. Meta said the network posed as job recruiters, visa agencies and private employers on Facebook, Instagram and WhatsApp.",
+    "The investigation began in September 2026, when Anthropic's automated systems flagged a Claude account for violating its usage policies. The account turned out to be one of at least 12 used in the larger operation. Claude was used for back-office work, including developing and maintaining recruitment software, managing applicant databases and generating administrative documents. Anthropic said at least 190 people entered the recruitment pipeline in September alone, 61 were processed for visas, at least 15 travelled to Russia, and one was recorded as having enlisted in the Russian armed forces.",
+    "OpenAI said the network claimed to have generated more than 70,000 recruitment leads but appeared to have signed up only around 70 recruits since 2025, suggesting a low success rate. All three companies said they banned or suspended accounts involved in the campaign for violating their terms of service and shared intelligence with other technology companies, researchers and authorities to prevent further recruitment attempts. Meta said it first detected and began removing the activity in early 2026.",
+    "The disclosure comes amid growing international concern over Russia's recruitment of foreign nationals as it seeks to replenish its forces in Ukraine. Kyiv's Coordination Headquarters for the Treatment of Prisoners of War says Russia has recruited more than 45,000 foreign nationals from 151 countries since its full-scale invasion in 2022. Russian Security Council Deputy Chairman Dmitry Medvedev said earlier this month that more than 392,000 people signed military service contracts in 2026, down from nearly 423,000 the previous year. The tech firms said they published their findings jointly to warn potential targets of the deceptive offers."
+   ]
+  },
+  {
    "headline": "US Soldier Denies Wrongdoing Over $400,000 Polymarket Bets on Maduro Raid",
    "category": "USA",
    "slug": "us-soldier-polymarket-maduro-bets-trial-testimony",
