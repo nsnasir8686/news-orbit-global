@@ -2,6 +2,22 @@
  "site": "News Orbit Global",
  "articles": [
   {
+   "slug": "california-police-recover-200m-stolen-nvidia-chips",
+   "headline": "California police recover $200m in stolen Nvidia chips after freeway chase",
+   "category": "World",
+   "date": "Thursday, December 17, 2026",
+   "image": "images/california-police-recover-200m-stolen-nvidia-chips.jpg",
+   "summary": "California police recovered an estimated $200 million in stolen Nvidia computing chips after stopping a stolen tractor-trailer on a freeway near Ontario, arresting two men.",
+   "body": [
+    "Police in California have recovered an estimated $200 million in stolen Nvidia computing chips after a freeway chase involving a tractor-trailer, in the latest major cargo theft near one of the United States' biggest freight hubs. Officers from the Inland Empire Cargo Theft Task Force, a group of law enforcement agencies around the San Bernardino Valley east of Los Angeles, pulled over the big rig near Ontario, California, on December 9 after it was reported stolen from a truck stop. The truck, trailer and cargo were recovered.",
+    "Police said the driver, 25-year-old Amrinder Singh, was arrested after the stop. Investigators then identified two vehicles suspected of following the stolen truck and located a second stolen trailer in Palmdale, northwest of Los Angeles. A second suspect, 36-year-old Bhanu Partap Rana, was later arrested, and both men were booked into the West Valley Detention Center, authorities said.",
+    "The recovered cargo consisted of Nvidia chips with an estimated retail value exceeding $200 million, the task force said. Authorities have not said what type of chips were stolen, and prices vary widely, reaching as high as hundreds of thousands of dollars for a single chip. Nvidia is the dominant maker of computer chips used to train and run artificial intelligence models, which has made its hardware a prime target as demand for AI computing power surges.",
+    "US media report both men pleaded not guilty to felony grand theft. San Bernardino County prosecutors also filed a special allegation that the property taken exceeded $3 million in value, and bail was set at $100,000. Their next court hearings are scheduled for December 21 and 28 in Rancho Cucamonga. Detectives say the investigation remains ongoing as they work to identify additional individuals who may have been involved.",
+    "The recovery comes weeks after another Nvidia shipment disappeared in California. A shipment of Nvidia computer hardware worth $11.4 million vanished after leaving Oakland in August, according to the Bay Area News Group. Some US outlets reported the FBI is also examining the latest case from a national security perspective, though authorities have not said where the stolen chips were intended to go.",
+    "US-led restrictions have barred China from getting Nvidia's most advanced AI chips, raising the black-market value of the hardware. Police have not linked this case to any smuggling network, and the destination of the cargo remains unknown. The court hearings later this month are expected to reveal more about the evidence and the alleged roles of the two suspects."
+   ]
+  },
+  {
    "slug": "trump-vetoes-epstein-files-bill-midnight",
    "headline": "Trump vetoes Epstein files bill minutes before midnight deadline",
    "category": "World",
