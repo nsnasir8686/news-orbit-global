@@ -2,6 +2,22 @@
   "site": "News Orbit Global",
   "articles": [
     {
+      "slug": "tanker-sunk-djibouti-four-crew-missing",
+      "headline": "Tanker sinks off Djibouti after projectile strike, four crew missing",
+      "category": "World",
+      "date": "Thursday, December 17, 2026",
+      "image": "images/tanker-sunk-djibouti-four-crew-missing.jpg",
+      "summary": "A tanker identified as the Lilac sank off Djibouti after an unknown projectile strike; 19 of 23 crew were rescued and four remain missing, maritime agencies said.",
+      "body": [
+        "A tanker has sunk off the coast of Djibouti after being struck by an unknown projectile, leaving four crew members missing and several others injured, the United Kingdom Maritime Trade Operations (UKMTO) has reported. The attack took place on Wednesday about 33 nautical miles, or 61 kilometres, northeast of Djibouti in the Gulf of Aden, not far from the Bab al-Mandeb Strait linking the gulf with the Red Sea. UKMTO said a verified source confirmed the vessel sustained major damage from the strike, resulting in multiple casualties and the tanker being sunk.",
+        "The maritime agency did not officially name the ship, its flag or cargo, or say who was responsible for the attack. However, maritime security firms identified the vessel as the Dominica-flagged oil and chemical tanker Lilac, owned by Saudi Arabia's Bakri Group. Ellie Shafik of Vanguard Tech told the AFP news agency the attack was likely launched by Yemen's Iran-backed Houthis. That assessment has not been officially confirmed, and no group had claimed responsibility by Wednesday evening.",
+        "Vanguard said 19 of the 23 crew members on board were rescued by a sailing yacht whose master witnessed the attack, while four seafarers remain missing. Search and rescue operations are being coordinated by the Djibouti Coast Guard, with the Djiboutian navy assisted by French forces stationed in the country. Reports said two of the rescued crew suffered burn injuries. The status of the missing crew remains unconfirmed, and there has been no reported environmental impact so far.",
+        "According to maritime reports, the 2009-built Lilac had unloaded its cargo of oil at the port of Djibouti on Wednesday morning before continuing its voyage toward Fujairah in the United Arab Emirates. The vessel was struck at about 13:37 UTC, according to UKMTO. Lloyd's List reported that the tanker is linked to Saudi Arabian shipping interests and operated by a Dubai-based company controlled by the Bakri Group, one of the kingdom's largest privately owned business groups.",
+        "The sinking raises fresh concerns about renewed attacks on commercial shipping in the Gulf of Aden and Red Sea, one of the world's most important trade routes. Houthi attacks on vessels in the region have previously forced many shipping companies to reroute around southern Africa, adding cost and time to global trade. Analysts say a confirmed return to tanker attacks near Bab al-Mandeb would increase insurance costs and could again disrupt traffic through the Suez Canal corridor.",
+        "Authorities in Djibouti are continuing the search for the four missing seafarers. Investigators are expected to examine what type of projectile struck the tanker and where it was launched from. Shipping companies operating in the western Gulf of Aden have been advised to exercise caution. News Orbit Global will update this story as more verified information becomes available about the missing crew and responsibility for the attack."
+      ]
+    },
+    {
       "slug": "google-1bn-ftc-settlement-schools-ai-opt-out",
       "headline": "Google to pay $1bn and let schools switch off AI in FTC settlement",
       "category": "World",
