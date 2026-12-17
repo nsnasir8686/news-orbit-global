@@ -2,6 +2,21 @@
  "site": "News Orbit Global",
  "articles": [
   {
+   "slug": "us-house-rejects-defence-bill-third-time",
+   "headline": "US House rejects $1.15 trillion defence bill for third time",
+   "category": "World",
+   "date": "Thursday, December 17, 2026",
+   "image": "images/us-house-rejects-defence-bill-third-time.jpg",
+   "summary": "The US House of Representatives has rejected the roughly $1.15 trillion annual defence bill for the third time in less than a week, voting 216 to 205 against it and putting a 65-year streak of passing the measure at risk.",
+   "body": [
+    "The United States House of Representatives has rejected the annual defence bill, worth about $1.15 trillion, for the third time in less than a week. Lawmakers voted late on Wednesday by 216 to 205 against the package, dealing a major setback to Republican leaders and to Defense Secretary Pete Hegseth, who has pushed for a large increase in military spending. The National Defense Authorization Act, known as the NDAA, has passed every year since its inception 65 years ago in 1961, and its failure would be the first in the measure's history.",
+    "The bill was overwhelmingly opposed by Democrats, with only four voting in support. Democrats want restrictions on funding for the US-Israeli war on Iran, which began almost ten months ago and has had significant global economic consequences after Tehran closed the Strait of Hormuz. Of the 216 lawmakers who voted against the bill, 15 were Republicans. Republican Tim Burchett said he opposed the measure because it included $800 million for Ukraine and what he described as bailing out $56 billion in bad loans to China. Fellow Republican Victoria Spartz opposed it because a provision restoring pensions for former Delphi employees had been removed, saying her party should deliver justice for those retirees.",
+    "The vote was the third failed attempt in under a week, after procedural votes on December 10 and December 15 also fell short, leaving the bill's fate uncertain ahead of Congress's planned year-end recess. President Donald Trump's Republicans hold only a slim majority in the House, and a handful of fiscal conservatives have joined Democrats in arguing that the United States should not increase military spending at a time of massive budget deficits. The House and Senate versions of the legislation are each about 4,000 pages long.",
+    "If the bill ultimately fails, salary increases for soldiers, new construction projects and extra policy provisions will all be put on hold, although the Pentagon, which oversees the US military, will continue to operate. The Senate has its own version of the bill, but it is unclear whether it will pass before the end of the year. Senate Majority Leader John Thune cautioned on Wednesday that bipartisan negotiations had failed to achieve agreement on language restricting military operations against Iran, a war that has proved deeply unpopular among Americans.",
+    "Democrats could seek to amend the bill when they take control of both the House and the Senate in January, following their victories over Republicans in November's midterm elections. Congress could also sidestep the impasse by passing a fiscal 2027 defence bill in January under the new Congress. For now, however, one of the few major pieces of legislation that Congress has passed every year for 65 years hangs in the balance, and lawmakers face the prospect of working through the Christmas period to find a way forward."
+   ]
+  },
+  {
    "slug": "chinese-companies-hunt-ai-chips-us-restrictions",
    "headline": "Chinese firms hunt for AI chips as US tightens the net",
    "category": "World",
