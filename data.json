@@ -2,6 +2,21 @@
  "site": "News Orbit Global",
  "articles": [
   {
+   "slug": "chinese-companies-hunt-ai-chips-us-restrictions",
+   "headline": "Chinese firms hunt for AI chips as US tightens the net",
+   "category": "World",
+   "date": "Thursday, December 17, 2026",
+   "image": "images/chinese-companies-hunt-ai-chips-us-restrictions.jpg",
+   "summary": "Chinese tech giants Tencent and Alibaba have explored using US data centres to rent cutting-edge AI computing power, while other firms develop chip-smuggling routes through Europe and South Korea, as Washington tightens restrictions on China's access to advanced Nvidia chips.",
+   "body": [
+    "Chinese companies are hunting for new ways to obtain advanced artificial intelligence chips as the United States tightens restrictions on China's access to the technology, in what has become a cat-and-mouse game between Washington and Beijing's tech sector. Tech giants Tencent and Alibaba have both looked into using data centres in the United States, which can still legally rent cutting-edge computing power to Chinese companies through remote access, according to people familiar with the matter cited by Reuters. A US rule published last month limits how much computing power overseas data centres can provide to Chinese customers without US approval, pushing firms to look closer to American soil.",
+    "One person familiar with the discussions summarised the shift bluntly: Chinese companies have been saying they cannot do it in Southeast Asia, so they will move to Northern Virginia, the heartland of America's data centre industry. Tencent and Alibaba did not immediately respond to requests for comment. US data centres may prove only a short-term solution, however, as policymakers in Washington push to close the remote-access loophole. Representative John Moolenaar, the Michigan Republican who chairs the House Select Committee on China, wrote to Commerce Secretary Howard Lutnick this week saying Congress is working on legislation to rein in Chinese remote access to US-based data centres. The Commerce Department did not immediately respond to a request for comment.",
+    "Beyond legal workarounds, companies have also developed chip-smuggling routes through Europe and South Korea, according to three other people familiar with the matter, after the US began requiring licences for shipments of advanced chips to several Southeast Asian countries over concerns they would be diverted to China. The new routes include Poland and other countries in Eastern Europe. Reuters also reviewed WeChat postings advertising Nvidia's Blackwell chips for sale in recent days, including two postings showing the banned chips available in Hong Kong and Shenzhen.",
+    "The latest US rule was issued after Nvidia chief executive Jensen Huang acknowledged an affair with a former executive at Megaspeed, a Singapore cloud company that worked with Alibaba and that Washington suspects of illegally diverting Nvidia chips to China. US officials have accused the former executive, Alice Huang, of links to Chinese intelligence, an allegation China denies. Nvidia said earlier this month it works to resolve allegations of diversion and halt would-be smugglers. The US last month added Megaspeed, an Alibaba subsidiary, and five related companies to a trade blacklist of entities it identified as national security risks.",
+    "The contest over AI chips began in 2022, when the United States first restricted exports of advanced chips to China, arguing they could be used to strengthen Beijing's military. Chinese companies responded by turning to a growing network of data centres in Malaysia, Thailand and Singapore offering remote access to the chips they could no longer buy outright. Each new US rule has been met with a new workaround, and the latest shift toward American data centres and European smuggling routes shows the lengths to which Chinese firms will go to secure the computing power needed to train their AI models, even as Washington prepares its next move."
+   ]
+  },
+  {
    "slug": "daniel-duggan-extradited-us-china-pilot-training",
    "headline": "Ex-Marine pilot extradited to US over China training allegations",
    "category": "World",
