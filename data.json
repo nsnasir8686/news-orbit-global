@@ -2,6 +2,22 @@
  "site": "News Orbit Global",
  "articles": [
   {
+   "slug": "texas-petrochemical-plant-fire-channelview",
+   "headline": "Massive fire engulfs Texas petrochemical plant, residents told to shelter indoors",
+   "category": "World",
+   "date": "Thursday, December 17, 2026",
+   "image": "images/texas-petrochemical-plant-fire-channelview.jpg",
+   "summary": "A large fire at LyondellBasell's Channelview complex east of Houston sent thick black smoke over the area, triggered shelter-in-place orders and shut nearby schools, before being extinguished with no injuries reported.",
+   "body": [
+    "A massive fire broke out at a petrochemical plant in Channelview, Texas, east of Houston, sending thick black smoke billowing into the sky and prompting authorities to order nearby residents to shelter indoors. The blaze erupted at around 10:45 a.m. local time on Wednesday inside an operating unit at the North Plant of LyondellBasell's Channelview Complex on Sheldon Road, the company said. Reports of an explosion accompanied the first alerts, and multiple emergency agencies rushed to the sprawling site along the Houston Ship Channel.",
+    "The Harris County Sheriff's Office issued a shelter-in-place advisory for neighbourhoods north of US Highway 90, as well as homes and businesses along Miller Roads 1, 2 and 3. Road closures were imposed around the plant, including parts of Sheldon Road and Highway 90. The Channelview Independent School District placed its campuses under emergency shelter measures, keeping students and staff inside buildings and shutting down heating, ventilation and air-conditioning systems as a precaution. The district lifted the restrictions at about 1:30 p.m., allowing schools to resume normal operations.",
+    "LyondellBasell said the fire remained contained to the affected area and confirmed that all workers were accounted for, with no employees injured. The company later announced the blaze had been extinguished by approximately 4:45 p.m. Central time, roughly six hours after it started. Air monitoring by the site, third-party contractors and government agencies showed no off-site air quality impacts, the company said, and public roads around the complex reopened by Wednesday night. Internal emergency response teams remained on site overnight to monitor the area.",
+    "Harris County Judge Lina Hidalgo said the fire began during a process that converts ethane into ethylene, and officials believed quench oil, used for temperature control in that process, was what was burning. The Harris County Fire Marshal's Office dispatched its hazardous materials team and will investigate the cause of the fire. The exact cause and the extent of equipment damage have not yet been established, and the company has not said when the affected unit will restart or what production losses it expects.",
+    "The Channelview complex covers approximately 4,000 acres and is one of the largest petrochemical facilities on the US Gulf Coast. Its North Plant produces ethylene, propylene, butadiene and benzene, essential chemical building blocks used in plastics, synthetic rubber, packaging, construction and automotive manufacturing. Because of its scale, any prolonged shutdown at the site can ripple through chemical supply chains, and energy markets were watching closely for news of a restart timeline.",
+    "The incident is the latest in a series of fires at Gulf Coast industrial sites that have raised questions about safety at ageing petrochemical facilities, though officials stressed that this blaze caused no injuries and no detected harm to surrounding communities. Investigators are expected to examine the unit once it is safe to enter, and residents who sheltered indoors for several hours have been told the immediate danger has passed."
+   ]
+  },
+  {
    "slug": "california-police-recover-200m-stolen-nvidia-chips",
    "headline": "California police recover $200m in stolen Nvidia chips after freeway chase",
    "category": "World",
