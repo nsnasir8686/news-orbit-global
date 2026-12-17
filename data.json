@@ -2,6 +2,24 @@
   "site": "News Orbit Global",
   "articles": [
     {
+      "slug": "google-1bn-ftc-settlement-schools-ai-opt-out",
+      "headline": "Google to pay $1bn and let schools switch off AI in FTC settlement",
+      "category": "World",
+      "date": "Thursday, December 17, 2026",
+      "image": "images/google-1bn-ftc-settlement-schools-ai-opt-out.jpg",
+      "summary": "Google has agreed to pay $1 billion, the largest penalty under US children's online privacy law, and let schools and parents use search without AI features to settle Federal Trade Commission claims.",
+      "body": [
+        "Alphabet's Google has agreed to pay $1 billion and let parents and schools use its search engine without AI mode to settle claims by the US Federal Trade Commission, according to court documents filed on Wednesday. The agreement gives families and educators greater control over how children interact with artificial intelligence in the classroom and at home.",
+        "Google came under fire this year when it announced it would turn off AI tools by default on school accounts, but provided no way for schools to turn off the AI chatbot interface embedded in its search engine. In November, the company said students would not be able to use its search engine in class unless their school also opted in to AI features, drawing a wave of criticism from parents and schools.",
+        "The settlement filed in California federal court resolves the FTC's claims that Google deceptively rolled out its Gemini chatbot to users under 13 without seeking parental consent and violated the law restricting how companies gather online data on children. The FTC's 49-page complaint alleged the company turned on a Gemini-powered chatbot feature by default for children under 13 without parental and school consent.",
+        "The $1 billion penalty is the largest ever obtained for a violation of the Children's Online Privacy Protection Rule, which restricts how websites, apps and other online services collect and share information from children under 13. The FTC hailed the settlement as a victory for parents, saying it highlights the high price companies will pay when they try to take control away from families.",
+        "Under the settlement, Google will be required to let parents and schools switch to a web search mode that does not include AI features, and parents will also be able to disable Gemini. Google confirmed in a blog post that in the coming months, K-12 school administrators globally can choose a version of Search without AI Overviews, AI Mode or Lens, while still keeping the Web, Images, Videos, News and Books tabs. Parents can do the same for their children's accounts through Family Link.",
+        "Google said it had heard clearly from educators, parents and policymakers that schools and families want more control over AI products for students. The company added that it still believes responsibly designed, student-appropriate AI features in search can have a positive impact on learning, but stressed that the choice to enable those features will belong to schools.",
+        "The settlement comes amid mounting legal and regulatory pressure on the Mountain View, California-based company, which is also facing a lawsuit filed earlier this month by parents in eight states. Google had already turned off Gemini by default on parentally supervised accounts of users under 13 in October 2025, and last month said it would turn off Gemini AI tools by default for school student accounts, allowing administrators to opt in.",
+        "For schools worldwide, the practical change is significant: administrators will soon be able to keep ordinary web search for students without accepting AI overviews or chatbot answers. Education groups have argued that such a choice protects children's privacy and keeps learning tools under teacher and parent control. How quickly the new controls roll out, and how many schools choose the AI-free version, will be closely watched in the coming months."
+      ]
+    },
+    {
       "slug": "us-ends-sudan-tps-protection-2018-beneficiaries",
       "headline": "US ends nearly 30 years of deportation protection for Sudanese nationals",
       "category": "World",
