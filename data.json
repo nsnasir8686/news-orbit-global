@@ -2,6 +2,23 @@
   "site": "News Orbit Global",
   "articles": [
     {
+      "slug": "eu-fines-tiktok-record-1-91-billion-addictive-design",
+      "headline": "EU fines TikTok record €1.91 billion over addictive design",
+      "category": "World",
+      "date": "Friday, December 18, 2026",
+      "image": "images/eu-fines-tiktok-record-1-91-billion-addictive-design.jpg",
+      "summary": "The European Commission has fined TikTok a record €1.91 billion for failing to protect users, especially children, from the harmful impact of its addictive design, and ordered changes including disabling infinite scroll.",
+      "body": [
+        "The European Union announced on Thursday a fine of 1.91 billion euros, roughly $2 billion, against TikTok for failing to protect users, especially children, from what regulators called the harmful impact of its addictive design. The penalty, issued by the European Commission, the EU's executive arm, is the largest ever imposed under the bloc's Digital Services Act (DSA), the sweeping online law that regulates big technology companies.",
+        "Brussels also ordered the Chinese-owned platform to change its design, including disabling addictive features such as endless scrolling, implementing effective screen-time breaks and preventing minors from using the platform at night, or face further fines. TikTok must pay the fine within three months and has until late May 2027 to lay out the measures it will take to address the violations. Failure to comply could bring periodic penalty payments of up to 5 percent of its average daily worldwide turnover for each day of delay.",
+        "TikTok's addictive design poses serious well-being risks to all users, EU technology chief Henna Virkkunen said in a statement. She compared the app to a slot machine that even minors can access 24 hours a day, seven days a week. The Commission said features such as infinite scroll, autoplay, short videos and highly personalised feeds reinforce excessive and compulsive use of the service, making it extremely difficult for many users to disengage.",
+        "Regulators said TikTok failed to assess how its design posed serious risks to users' physical and mental well-being, and then failed to put in place reasonable, proportionate and effective measures to mitigate them. The Commission cited public data suggesting users can watch more than 500 videos a day, and that 15 percent of minors spend more than four hours a day on the platform. It said tools such as screen-time limits do not effectively help users curb excessive use.",
+        "The fine follows a formal investigation launched in February 2024 into whether TikTok, which counts about 189 million users in the European Union, was breaching the DSA, notably on the protection of minors. In February this year the Commission told TikTok to alter its addictive design but was not satisfied with the proposed changes. Officials said the infringement lasted at least until February 2026. The DSA allows penalties of up to 6 percent of a company's global turnover.",
+        "TikTok, owned by Beijing-based ByteDance, said it strongly disagreed with the Commission's decision and would appeal it before the EU courts. A spokesperson said the company had sought to address the concerns but the regulator was not interested. The record fine dwarfs earlier DSA penalties, including a 120-million-euro fine against Elon Musk's X platform in December 2025 and fines of 550 million and 200 million euros against e-commerce giants AliExpress and Temu.",
+        "The decision mirrors a growing global drive to protect children online and curb addiction to social media. Beyond the fine, TikTok faces further scrutiny in the EU, where the Commission has published other preliminary findings of separate DSA violations that could lead to new fines if the company does not make changes. Whether the ordered design changes, from ending infinite scroll to night-time restrictions for minors, will reshape how the app works for its European users now depends on TikTok's action plan and the outcome of its court appeal."
+      ]
+    },
+    {
       "slug": "iran-hits-eight-oil-tankers-single-day-hormuz",
       "headline": "Iran hits at least eight oil tankers in a day, biggest since war began",
       "category": "World",
