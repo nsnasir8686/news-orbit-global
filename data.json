@@ -2,6 +2,23 @@
   "site": "News Orbit Global",
   "articles": [
     {
+      "slug": "japan-bank-raises-rate-1-5-percent-highest-since-1995",
+      "headline": "Japan raises interest rates to 1.5%, highest since 1995",
+      "category": "World",
+      "date": "Friday, December 18, 2026",
+      "image": "images/japan-bank-raises-rate-1-5-percent-highest-since-1995.jpg",
+      "summary": "The Bank of Japan raised its benchmark rate by a quarter point to 1.5 percent on Friday, a 31-year high, as inflation stays above target and the yen remains weak.",
+      "body": [
+        "Japan's central bank has raised interest rates to their highest level in three decades, lifting its benchmark rate to 1.5 percent on Friday as policymakers try to keep a lid on inflation amid booming artificial intelligence-related investment, a weak yen and elevated oil prices. The Bank of Japan (BOJ) voted 7-2 in favour of raising the rate from 1.25 percent, following two earlier quarter-point hikes in June and September this year.",
+        "The move takes Japanese borrowing costs to levels not seen since 1995 and marks the first time since 1989 that the BOJ has raised interest rates three times in a single year. Board members Toichiro Asada and Ayano Sato dissented from Friday's decision. It was the seventh rate rise under Governor Kazuo Ueda, the most under any governor in at least half a century, according to reports of the decision.",
+        "Price pressures remain the central reason for the tightening. Japan's core consumer inflation index, which excludes volatile fresh food prices, rose 2.6 percent in November from a year earlier, data released on Friday showed. That is above the BOJ's 2 percent price stability target for a third consecutive month and the fastest pace in a year, squeezing household budgets even as wages and AI-linked demand grow.",
+        "Governor Ueda told a news conference the bank plans to continue raising rates next year and adjust the degree of monetary easing in line with economic conditions and inflation. The yen strengthened from a four-month low after the announcement and stood at about 161.15 per US dollar on Friday, while the 10-year Japanese government bond yield stood at 2.695 percent, reports said.",
+        "The decision was widely expected by economists and investors. A Reuters poll had forecast the BOJ would raise rates to 1.5 percent on Friday, followed by another increase to 1.75 percent by the end of March and once more to 2 percent before 2028. Shigeto Nagai, head of Japan economics at Oxford Economics, said he expects the bank to hike again next year, maintaining a call for an April rise to a terminal rate of 1.75 percent.",
+        "Friday's hike continues a policy normalisation that began in 2024, when the BOJ scrapped its negative interest rate of minus 0.1 percent with its first hike in 17 years. For decades Japan kept borrowing costs ultra-low to fight deflation. Now, with inflation persistent, energy costs high and the US Federal Reserve also raising rates this month, Japanese policymakers face pressure to keep pace so the yen does not slide further.",
+        "Analysts say another quarter-point hike to 1.75 percent in 2027 is possible, particularly if the yen remains weak, though the pace will depend on inflation, wage growth and the impact of higher borrowing costs on households and companies. Investors will watch Ueda's guidance closely for clues on how high, and how fast, Japanese rates could rise in the year ahead."
+      ]
+    },
+    {
       "slug": "eu-60-million-serbia-baric-blast-cleanup-experts",
       "headline": "EU pledges €60 million for Serbia blast cleanup as experts test contamination",
       "category": "World",
