@@ -2,6 +2,23 @@
   "site": "News Orbit Global",
   "articles": [
     {
+      "slug": "spain-renfe-cyberattack-personal-data-compromised",
+      "headline": "Spain's rail operator Renfe hit by cyberattack exposing personal data",
+      "category": "World",
+      "date": "Sunday, December 20, 2026",
+      "image": "images/spain-renfe-cyberattack-personal-data-compromised.jpg",
+      "summary": "Spain's state rail operator Renfe says a cyberattack compromised personal information of users registered on its website, including email addresses, phone numbers and hashed passwords. It says there is no evidence credit card data was accessed and has urged customers to change their passwords.",
+      "body": [
+        "Spain's state rail operator Renfe says it has been hit by a cyberattack that compromised the personal information of users registered on its website, Al Jazeera reported on Saturday. The state-owned company confirmed it had detected unauthorised access to certain corporate systems by a third party at the start of the week, and the attack is believed to have begun on December 11.",
+        "Channel NewsAsia, reporting from Madrid, said Renfe announced on Saturday that intruders had gained access to personal data such as email addresses and telephone numbers, as well as passwords for its loyalty programme. Renfe said credit card information and numbers of government-issued identity documents were not compromised. It advised customers to change their passwords and to be vigilant towards any unusual activity on their accounts.",
+        "More detailed reporting on Renfe's notice to affected people says the intrusion began on December 11, information on registered website users was taken out of its systems on December 13, and the unauthorised access was detected on December 14. The data taken covers email addresses, telephone numbers, Mas Renfe loyalty card numbers and passwords that Renfe says were protected by cryptographic hashing, meaning they cannot be read directly. Renfe says there is no record that bank card data or identity documents were affected, and no evidence so far that the data has been used for fraud.",
+        "Renfe said that from the moment of detection, its planned response and containment procedures were immediately activated, limiting the detected access and deploying additional security measures. It added that an investigation is ongoing to determine the full extent of the incident. Reports on the company's notice say it brought in outside specialists for a forensic investigation, filed a complaint with the Guardia Civil and notified the Spanish Data Protection Agency, as well as informing cybersecurity authorities.",
+        "Renfe has not confirmed how many people were affected by the cyberattack. It has asked users to take precautionary measures, including changing the password they use to log in to the site, and recommended they also change passwords for other services if they use the same one. Security reporting on the notice warns that the stolen contact details could be used for phishing or impersonation by email, text message or phone, and that criminals could try to crack particularly weak passwords and reuse them on other services.",
+        "This is Renfe's second customer data breach in under three months. In September, the operator said a cyberattack had exposed customer details, and in November it said an attack on systems linked to ticket sales on September 24 may have exposed customers' identity numbers, passwords and travel histories. The new notice does not link the two incidents. The disclosure also comes amid a sharp rise in cyberattacks in Europe, where companies and public services have faced a growing list of intrusions this year.",
+        "Renfe has not said how the intruder got into its systems or who was behind the attack, and the forensic investigation is continuing. For registered users, the immediate advice is clear: change the Renfe password now, change it anywhere else it was reused, and treat unexpected messages claiming to be from the rail operator with caution until the full scope of the breach is known."
+      ]
+    },
+    {
       "slug": "two-killed-israeli-strike-jarmaq-southern-lebanon",
       "headline": "Two killed in Israeli strike on Jarmaq in southern Lebanon",
       "category": "World",
