@@ -2,6 +2,23 @@
   "site": "News Orbit Global",
   "articles": [
     {
+      "slug": "japan-megaquake-advisory-hokkaido-7-4-earthquake",
+      "headline": "Japan issues megaquake advisory after 7.4 quake off Hokkaido",
+      "category": "World",
+      "date": "Saturday, December 19, 2026",
+      "image": "images/japan-megaquake-advisory-hokkaido-7-4-earthquake.jpg",
+      "summary": "Japan issued a megaquake advisory for 182 municipalities after a magnitude 7.4 quake off Hokkaido, warning of a raised chance of a magnitude 8 quake within a week, though there was no tsunami danger and no reported damage or injuries.",
+      "body": [
+        "Japan has issued a rare megaquake advisory for Hokkaido and six other prefectures on its northeastern coast after a powerful offshore earthquake struck near the country's northern main island on Friday night. The quake was first reported at a preliminary magnitude of 7.2 and was later upgraded to 7.4 by the Japan Meteorological Agency in a statement early on Saturday announcing the advisory, according to the Associated Press reporting carried by Channel NewsAsia, the Economic Times and other outlets.",
+        "The agency said the earthquake struck at about 9:55 p.m. local time on Friday off Hokkaido's eastern coast, at a depth of about 40 kilometres, on the northern end of the Chishima, or Kuril, Trench. Shaking of upper 5 on Japan's seven-point seismic intensity scale was recorded in eastern Hokkaido, a level at which unsecured furniture can topple and dishes and books can fall from shelves. The United States Geological Survey measured the same quake independently at magnitude 7.1.",
+        "There was no danger of a tsunami, the meteorological agency said, and no tsunami warning was issued. There were also no immediate reports of major damage or injuries from Friday's quake. Japan's Nuclear Regulation Authority said no abnormality had been found at nuclear power plants and facilities in Hokkaido and in the nearby Aomori prefecture.",
+        "Even so, authorities warned residents on Saturday of the possibility of further major earthquakes. The megaquake advisory covers 182 municipalities along the northeastern coast, in seven prefectures from Chiba, next to Tokyo, to Hokkaido, and urges people to exercise extra caution for about a week. Officials called on residents to stay ready to evacuate quickly if necessary and to keep emergency supplies at hand.",
+        "Officials stressed that the advisory is not a prediction that another earthquake will happen, and it is not a recommendation to evacuate. They said the likelihood of a magnitude 8 earthquake occurring within one week has risen from 0.1 percent to about 1 percent. Disaster Management Minister Goshi Hosono told an emergency meeting that a megaquake could trigger powerful shaking and a tsunami, but that officials are unsure whether such an event will take place. Authorities also warned against misinformation claiming to predict an exact date or time, saying the government would issue no such forecasts.",
+        "The advisory system for Japan's northern trenches was created using lessons from the magnitude 9.0 earthquake of 2011, which triggered a tsunami that killed or left missing around 18,500 people and wrecked the Fukushima nuclear plant. That disaster remains the reference point for Japan's earthquake preparedness, and officials say the purpose of the advisory is to make sure coastal communities are ready, not to cause alarm.",
+        "For now, life in the affected prefectures continues under a week of heightened caution. Residents have been asked to check evacuation routes, secure furniture, and keep food, water and other emergency supplies ready, while authorities monitor seismic activity along the Kuril Trench. The government says it will update the public if the situation changes, and the advisory is expected to remain in place for about a week unless a further major quake occurs."
+      ]
+    },
+    {
       "slug": "iran-accuses-us-arming-dissidents-500-weapons-seized",
       "headline": "Iran accuses US of arming dissidents, says nearly 500 weapons seized",
       "category": "World",
