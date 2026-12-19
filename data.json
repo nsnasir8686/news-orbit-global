@@ -2,6 +2,22 @@
   "site": "News Orbit Global",
   "articles": [
     {
+      "slug": "ukraine-strikes-ilsky-oil-refinery-krasnodar-ninth-time",
+      "headline": "Ukraine strikes Ilsky oil refinery in southern Russia for ninth time this year",
+      "category": "World",
+      "date": "Sunday, December 20, 2026",
+      "image": "images/ukraine-strikes-ilsky-oil-refinery-krasnodar-ninth-time.jpg",
+      "summary": "Ukraine's military says it struck the Ilsky oil refinery in Russia's Krasnodar region overnight, causing explosions and fires at a plant processing about 6.6 million tonnes of oil a year. Kyiv says it is the ninth strike on the refinery in 2026.",
+      "body": [
+        "Ukraine's military said on Saturday it had struck the Ilsky oil refinery in Russia's southern Krasnodar region, causing multiple explosions and fires at one of the largest oil-processing facilities in southern Russia, Reuters reported. The General Staff of the Armed Forces of Ukraine said the strikes took place on the evening of Friday, December 18, and overnight into Saturday, December 19, in the Seversky district of Krasnodar Krai, and that a hit on the target had been recorded.",
+        "According to Kyiv, the refinery processes about 6.6 million tonnes of oil a year and produces petrol, diesel and other petroleum products used to supply Russian troops. Ukraine's Defence Ministry said this was the ninth strike on the Ilsky refinery in 2026 and the third in December alone, adding that a fuel tank caught fire again during the latest attack. The plant was previously hit on November 18, and Ukrainian officials say it has been targeted repeatedly through the year.",
+        "Russian authorities did not name the facility. Officials in the Krasnodar region said a fire broke out at an enterprise in the Seversky district, the same district where the Ilsky refinery is located, without identifying it. Reuters said it could not independently verify the reports from either side, and the full extent of the damage, including whether production has stopped, has not been independently established.",
+        "The strike was part of a wider overnight wave of attacks across southern Russia. In the neighbouring Rostov region, a Ukrainian drone attack injured three people and damaged six apartment buildings in Rostov-on-Don, regional governor Yuri Slyusar said on Telegram. Ukrainian officials also said a drone launch base at Primorsko-Akhtarsk, in the Krasnodar region, was struck during the same operation, as Kyiv continues to target facilities it says support Russia's military and economic capabilities.",
+        "Ukraine has repeatedly struck Russian oil refineries through 2026 in a campaign aimed at the fuel supply of Russia's war effort. Kyiv argues that refineries supplying the Russian army are legitimate military targets, while Moscow condemns the attacks on energy infrastructure. The Ilsky plant, near the Black Sea coast, is a significant part of southern Russia's refining capacity, which is why it has been hit again and again despite repairs after earlier strikes.",
+        "The latest attack comes days before three brief US-negotiated holiday ceasefires are due to take effect between December 24 and January 8. Neither side has said whether the refinery strike, or the wider overnight drone attacks, will affect those planned truces. For now, both sides continue to report strikes deep behind the front line even as the holiday pause approaches."
+      ]
+    },
+    {
       "slug": "spain-renfe-cyberattack-personal-data-compromised",
       "headline": "Spain's rail operator Renfe hit by cyberattack exposing personal data",
       "category": "World",
