@@ -2,6 +2,23 @@
  "site": "News Orbit Global",
  "articles": [
   {
+   "slug": "nigeria-national-grid-collapses-twice-generation-zero",
+   "headline": "Nigeria's national grid collapses twice in a day as generation falls to zero",
+   "category": "World",
+   "date": "Sunday, December 20, 2026",
+   "image": "images/nigeria-national-grid-collapses-twice-generation-zero.jpg",
+   "summary": "Nigeria's national electricity grid has collapsed twice in little over a day, with generation crashing from almost 4,000 megawatts to zero and leaving parts of the country of more than 240 million people without power. The grid operator says it is investigating, and has not ruled out sabotage.",
+   "body": [
+    "Nigeria's national electricity grid has failed for the second time in just over 24 hours, cutting power generation from almost 4,000 megawatts to zero and leaving parts of the country without electricity, according to figures from the Nigerian Independent System Operator (NISO) reported by the Leadership newspaper.",
+    "The first collapse began on Wednesday, December 16, when high-voltage transmission lines tripped at about 1:05pm. NISO said the Ughelli-Benin and Ughelli-Sapele 330kV lines tripped simultaneously, knocking out 408.9MW of generation from the Delta power complex, while the Okpai-Onitsha lines removed a further 429MW from the Okpai complex. The sudden combined loss of about 838MW from a grid generating roughly 5,000MW triggered cascading failures across other generating units and transmission corridors.",
+    "Operator data showed generation sliding from 4,061.93MW early on Wednesday to 2,830.75MW by 2pm, and within an hour to just 0.5MW, with only one plant, at Omoku, still feeding the grid. By late afternoon, six of the country's 11 electricity distribution companies, known as DisCos, were receiving no allocation at all, while the remaining five shared just 300MW between them.",
+    "The grid failed again on Thursday, December 17. After recovering to about 3,516MW by 1pm, generation plunged to 254.8MW by 2pm and to around 15.6MW by 3pm, with at one stage only the Benin and Ibadan distribution companies receiving allocations of 20MW each. NISO said restoration began immediately from its National Control Centre in Osogbo, Osun State, and supply gradually returned to parts of Abuja, Lagos, Benin, Onitsha and Lokoja, though full restoration had not been reached in its latest published figures.",
+    "NISO said a formal investigation is under way to determine the root cause of both failures, and that sabotage or external interference could not be entirely ruled out for the second collapse. Reuters reported the back-to-back failures alongside Nigeria's ageing infrastructure, under-investment and vandalism, while the Associated Press noted that unpaid gas-supplier bills have affected fuel supplies to power stations.",
+    "Nigeria has about 13,000MW of installed generation capacity, but the grid usually delivers only between 4,000MW and 5,000MW. The repeated collapses, coming just over a week before Christmas, have left businesses, hospitals and households across major cities including Lagos, Abuja, Port Harcourt, Enugu, Kano and Kaduna dependent on private generators and other costly alternatives.",
+    "— News Orbit Global"
+   ]
+  },
+  {
    "slug": "india-operation-lame-muslims-police-leg-shootings-uttar-pradesh",
    "headline": "India's 'Operation Lame': Muslims bear brunt of police leg shootings",
    "category": "World",
