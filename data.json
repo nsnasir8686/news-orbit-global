@@ -2,6 +2,23 @@
   "site": "News Orbit Global",
   "articles": [
     {
+      "slug": "us-strike-alleged-drug-boat-caribbean-four-killed",
+      "headline": "US strike on alleged drug boat in Caribbean kills four",
+      "category": "World",
+      "date": "Sunday, December 20, 2026",
+      "image": "images/us-strike-alleged-drug-boat-caribbean-four-killed.jpg",
+      "summary": "The US military killed four people in a strike on a small boat in the Caribbean Sea that it accused of trafficking drugs, Al Jazeera and Reuters reported. A separate attack a day earlier in the eastern Pacific left three survivors, who were rescued and transferred to a US Coast Guard cutter.",
+      "body": [
+        "The United States military has killed four people in a lethal strike on a small boat in the Caribbean Sea that it accused of trafficking drugs, Al Jazeera reported on Sunday, citing the US Southern Command. Reuters carried the same account, quoting Southern Command as saying confirmed intelligence had revealed the vessel's active involvement in narco-trafficking and that the operation killed four people it described as narco-terrorists.",
+        "The Associated Press reported that the Saturday strike was part of the Trump administration's ongoing campaign against alleged drug traffickers in Latin America, a campaign that has targeted low-profile vessels operating along established trafficking routes in the Caribbean and the eastern Pacific since September 2025. According to AP's count, Saturday's attack brought the number of people killed in such boat strikes to at least 257.",
+        "A separate attack a day earlier on a vessel in the eastern Pacific Ocean left three survivors, an unusual outcome in the campaign. Southern Command said it notified the US Coast Guard to activate the search-and-rescue system, and a commercial vessel, the Polar Chile, diverted to the area and located the three people in the water. They were reported to be in stable condition and were transferred to the Coast Guard Cutter Spencer, which will coordinate with Colombia on where to send them.",
+        "A Colombian official, speaking on condition of anonymity, told AP the Pacific attack occurred in international waters and that the survivors were being taken to Colombia, although their nationalities had not been confirmed. The Wall Street Journal had earlier reported the boat strike and the subsequent rescue, citing US officials.",
+        "Friday's attack came on the heels of a fatal boat strike by the US military on Thursday in the Caribbean Sea that killed three people. The US military released video of that vessel being rocked by two explosions and obscured by a plume of dark smoke. In all, three strikes in three days killed seven people and left three survivors.",
+        "The campaign has drawn legal challenges. Lawsuits have been filed against the administration by Ecuadorian fishermen who survived an earlier boat strike and by the families of two Trinidadian nationals killed in a separate attack. Critics have also noted that the military has not publicly released evidence that the targeted vessels were carrying drugs, while Washington maintains that intelligence confirmed their involvement in the drug trade.",
+        "Southern Command, the military headquarters that oversees US operations in Central and South America, has announced each strike on social media and posted unclassified video of the attacks. The latest strikes show the campaign continuing at a steady pace, with no sign of a pause despite the growing death toll and the questions raised by survivors' accounts."
+      ]
+    },
+    {
       "slug": "at-least-eight-killed-gopalganj-madaripur-clashes-lockdown",
       "headline": "At least 8 killed in Gopalganj-Madaripur clashes as Awami League lockdown continues",
       "category": "Bangladesh",
