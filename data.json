@@ -2,6 +2,24 @@
   "site": "News Orbit Global",
   "articles": [
     {
+      "slug": "australia-home-affairs-cyberattack-online-services-offline",
+      "headline": "Australia's Home Affairs department hit by cyberattack, some services taken offline",
+      "category": "World",
+      "date": "Sunday, December 20, 2026",
+      "image": "images/australia-home-affairs-cyberattack-online-services-offline.jpg",
+      "summary": "Australia's Department of Home Affairs said on Sunday it was responding to a cyberattack that hit some non-core online services, the latest in a wave of incidents across the country.",
+      "body": [
+        "Australia's Department of Home Affairs said on Sunday it was responding to a cyberattack that had hit some of its non-core online services, Reuters reported. The department, which is responsible for national security and sets cybersecurity policy, said the incident affected a limited number of services.",
+        "In an alert on its website, the department said it was responding to a cyber incident affecting a limited number of non-core online services. As a precaution, it took some online forms and portals offline while investigations continue. It apologised for the disruption and said alternative arrangements had been put in place where possible so people could continue accessing affected services.",
+        "The incident is the latest in a string of cyber incidents affecting Australian organisations in recent weeks. Prime Minister Anthony Albanese said last week that authorities were investigating possible links between the incidents and criminal groups. More than 60 Australian businesses and organisations have reportedly been affected during the wave.",
+        "On Saturday, Australian retailers Kmart and Aldi reported separate cybersecurity incidents. Aldi said a security incident affected some of its internal applications and supplier systems. Kmart told customers their information had been accessed through a breach involving Yotpo, a third-party platform used for customer reviews and loyalty services, exposing names, email addresses, order numbers and purchase details, but not payment details, according to reports.",
+        "Other government bodies have also been caught up in the incidents. The federal Attorney-General's Department confirmed unauthorised access to personal information held in its family dispute resolution register. Police forces in New South Wales and the Australian Capital Territory, along with other state agencies, have also reported cyber incidents and taken some online services offline.",
+        "The attacks come during the peak Christmas shopping period, adding pressure on retailers already dealing with outages. A major incident at supermarket group Woolworths earlier forced it to suspend online shopping, with flow-on effects for supply chains and store shelves.",
+        "Cyber Security Minister Tony Burke has warned that cyberattacks are likely to increase and has urged Australians to buy only what they need. State and territory leaders are expected to discuss artificial intelligence at a national cabinet meeting this week, amid concern that AI tools are helping criminals carry out attacks at greater scale.",
+        "Authorities have not said who was behind the Home Affairs incident or whether personal data was taken. The department said investigations were continuing and that the affected services were non-core. Further updates are expected as the investigation progresses and as officials assess whether the recent incidents are connected."
+      ]
+    },
+    {
       "slug": "jordan-execute-three-men-karak-church-attack",
       "headline": "Jordan to execute three men over deadly Karak church attack",
       "category": "World",
