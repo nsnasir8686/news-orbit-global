@@ -2,6 +2,23 @@
   "site": "News Orbit Global",
   "articles": [
     {
+      "slug": "rochester-monroe-county-sue-trump-lake-ontario-rename",
+      "headline": "New York county and city sue Trump over Lake Ontario rename",
+      "category": "USA",
+      "date": "Monday, December 21, 2026",
+      "image": "images/rochester-monroe-county-sue-trump-lake-ontario-rename.jpg",
+      "summary": "Monroe County and the City of Rochester have sued the Trump administration in federal court over renaming Lake Ontario 'Lake America', arguing the president had no authority and the Interior Department skipped required public, Tribal and Canadian consultation. They say the change has hurt tourism and will cost about $150,000 in signs and maps.",
+      "body": [
+        "Local governments in New York state have filed a federal lawsuit against the Trump administration challenging the renaming of Lake Ontario to 'Lake America', arguing that the president does not have the authority to change it. Monroe County, on the southern shore of the lake along the border between the United States and Canada, was joined in the lawsuit by the City of Rochester. Al Jazeera, USA Today and Monroe County's own announcement all reported the filing, which was made on Friday, December 18.",
+        "'Lake Ontario is more than a name on a map. It is part of our history and our heritage,' Monroe County Executive Adam Bello said in a statement announcing the case. Rochester Mayor Malik Evans joined Bello in announcing the joint suit. 'Our community and our residents were given no voice in this decision, so we are taking a stand to ensure the people of Monroe County and Rochester are heard and that the law is followed,' Bello said.",
+        "President Donald Trump signed an executive order on August 27 directing the Secretary of the Interior to rename the lake 'Lake America', amid a row with the Canadian government over tariffs. The order directed federal agencies to update geographic records, and the change has already begun spreading through federal rules, including a Coast Guard rule published on December 16 replacing the name in its regulations.",
+        "The lawsuit was filed in the US District Court for the Western District of New York. It names Trump, the Department of the Interior and Interior Secretary Doug Burgum as defendants, and asks the court to nullify and reverse the name change. The plaintiffs allege the administration violated the Administrative Procedure Act by failing to follow legal requirements for public input, including consultation with Tribal governments and neighbouring governments — in this case, Canada.",
+        "The complaint argues that Congress delegated naming authority to the Secretary of the Interior and the Board on Geographic Names, and that the president cannot unilaterally rename geographic features. It also notes that the name Ontario is derived from a word used by local Huron Indigenous peoples, 'oniatari:io', meaning 'lake of shining waters', and that the name predates both the United States and Canada, having been used since at least the 1600s for the smallest of the Great Lakes.",
+        "The local governments say the change has cost them revenue from tourism and put an undue burden on them to track different names for the shared body of water with Canada, which has refused to use the new name. Canadians make up about 30 percent of Monroe County tourists, the suit says, and the rename has pushed visitors away, hurting hotel tax revenue. Rochester estimates it will cost roughly $150,000 to update maps and trail signage, including about $148,000 for signs along one hiking trail.",
+        "Monroe County and Rochester are represented by Democracy Forward and the law firm Emery Celli Brinckerhoff Abady Ward & Maazel LLP. The Interior Department did not immediately respond to requests for comment reported by US media. The case now asks a federal judge to declare the executive order invalid, vacate the implementing order and permanently block the rename, setting up another court fight over the president's power to rename places by decree."
+      ]
+    },
+    {
       "slug": "us-senate-blocks-defence-bill-65-year-streak",
       "headline": "US Senate blocks $1.15 trillion defence bill, 65-year streak at risk",
       "category": "USA",
