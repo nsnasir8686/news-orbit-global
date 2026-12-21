@@ -2,6 +2,22 @@
   "site": "News Orbit Global",
   "articles": [
     {
+      "slug": "us-senate-fisa-section-702-extension-trump-73-25",
+      "headline": "US Senate sends FISA spy powers extension to Trump in 73-25 vote",
+      "category": "World",
+      "date": "Monday, December 21, 2026",
+      "image": "images/us-senate-fisa-section-702-extension-trump-73-25.jpg",
+      "summary": "The US Senate has approved a short-term renewal of the FISA Section 702 surveillance authority by 73 votes to 25, sending the bipartisan compromise to President Donald Trump. The extension runs to June 17, 2027, with transparency conditions on a secret court opinion and settlement payouts.",
+      "body": [
+        "The United States Senate has approved a short-term renewal of a controversial surveillance law, sending the bill to President Donald Trump's desk just as Congress wraps up its term. Al Jazeera and the Associated Press reported the same result. After months of deadlock, a last-minute bipartisan compromise on Section 702 of the Foreign Intelligence Surveillance Act, known as FISA, cleared the House of Representatives by 333 votes to 88 on Wednesday before passing the Senate by 73 votes to 25 early on Sunday morning.",
+        "Section 702 allows American intelligence agencies to collect and examine the communications of foreigners located outside the United States without first obtaining a warrant. Supporters in both parties say the programme is vital to preventing terrorism and catching spies. Critics, drawn from both progressive and conservative camps, warn that Americans' own messages can be swept up when they communicate with monitored targets overseas, and they have long demanded a warrant requirement before the FBI searches that data.",
+        "The authority had expired in June after earlier renewal efforts failed in bipartisan fashion, although intelligence collection was permitted to continue through next March under existing certifications. Trump administration officials pressed Congress to reauthorise the law this month before the session adjourned. The compromise extends the programme only until June 17, 2027, meaning the new Congress, where Democrats take control on January 3, will have to revisit the fight over privacy reforms or let the authority lapse again.",
+        "In exchange for their support, Democrats secured transparency conditions. The administration must declassify a March 17 opinion of the secretive Foreign Intelligence Surveillance Court concerning compliance issues in how intelligence agencies search Americans' communications. Under the bill, the Director of National Intelligence has 45 days from enactment to certify that the declassification review is complete. The administration must also disclose payouts from the Judgment Fund, the government account used to settle legal claims against the federal government.",
+        "The vote came during a broader end-of-year sprint in the Senate, which also confirmed more than 100 of Trump's nominees and passed a health care package. Notably, senators failed to advance the annual defence authorisation bill, leaving the $1.15 trillion measure unfinished and putting a 65-year streak of passing it at risk. Senator Mike Lee, who had threatened to delay the surveillance bill without new warrant requirements, lifted his hold after midnight but voted against the extension, saying it still lacks necessary reforms.",
+        "The measure now needs only Trump's signature to take effect. Once signed, the 45-day clock for releasing the court opinion and accounting for settlement payouts begins, and the June 2027 sunset will force another negotiation. Privacy advocates say the short extension keeps pressure on lawmakers to add safeguards, while intelligence officials argue any lapse would blind agencies to foreign threats. The debate that deadlocked Congress for months is therefore paused, not settled."
+      ]
+    },
+    {
       "slug": "chile-los-bronces-copper-mine-suspended-spill",
       "headline": "Chile suspends Anglo American copper mine after toxic spill",
       "category": "World",
