@@ -2,6 +2,23 @@
   "site": "News Orbit Global",
   "articles": [
     {
+      "slug": "sharjah-truck-bus-crash-12-killed-31-injured",
+      "headline": "Truck-bus crash in Sharjah kills 12, injures 31",
+      "category": "World",
+      "date": "Monday, December 21, 2026",
+      "image": "images/sharjah-truck-bus-crash-12-killed-31-injured.jpg",
+      "summary": "Twelve people were killed and 31 injured, 11 of them seriously, when a truck veered into a bus on Emirates Road in Sharjah early on Monday, police said.",
+      "body": [
+        "Twelve people were killed and 31 others injured when a loaded truck collided with a bus on Emirates Road in Sharjah in the early hours of Monday, in one of the deadliest road accidents reported in the United Arab Emirates this year.",
+        "Sharjah Police said their operations centre received a report of the collision at 5:05am. The crash happened after the Seventh Interchange on the stretch of Emirates Road heading towards Dubai, a major commuter and freight corridor linking the two emirates. Preliminary findings indicated that the truck veered off course and struck the bus, causing the bus to overturn.",
+        "Police put the total number of casualties at 43. Of the 31 injured, 11 sustained serious injuries, 11 were moderately injured and nine suffered minor injuries. Emergency teams were sent to the scene, traffic heading towards Dubai was diverted to parallel roads, and normal flow was later restored after rescue and ambulance crews cleared the wreckage.",
+        "Authorities have not yet released the names, ages or nationalities of those killed and injured, and it was not immediately clear where the bus had been travelling from or who was on board. Police have also not said why the truck left its path, whether fatigue, speed or a mechanical fault played a role, or whether anyone has been detained in connection with the crash.",
+        "The Sharjah collision is the third major truck-related road tragedy in the UAE in less than two months. In early November, at least 14 people were killed and 30 injured in Fujairah in a pile-up involving 18 cars and five trucks, while a late-November crash in Ras Al Khaimah killed at least 13 people and injured 26. The sequence has renewed questions about heavy-vehicle safety on the country's busiest highways, where lorries, buses and commuter cars share the same carriageways, often in the pre-dawn hours when visibility is poor and driver fatigue is a known risk.",
+        "Sharjah Police expressed condolences to the families of the dead and wished the injured a speedy recovery. Investigators are expected to examine the vehicles, road conditions and any available camera footage before reaching a final conclusion on responsibility. With 11 people still seriously injured in hospital, officials have warned that the casualty figures could change.",
+        "Road-safety campaigners in the Gulf have long argued that separating heavy trucks from passenger traffic at peak commuting times, enforcing rest breaks for long-haul drivers and expanding camera enforcement on inter-emirate highways could reduce the scale of such collisions. Monday's crash, coming before the morning rush on one of the region's busiest routes, is likely to intensify that debate as families await identification of the victims and hospitals treat the seriously injured."
+      ]
+    },
+    {
       "slug": "iranian-expert-targeted-assassination-car-blast-tehran",
       "headline": "Iranian expert killed in suspected targeted assassination near Tehran",
       "category": "World",
