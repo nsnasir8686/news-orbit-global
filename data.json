@@ -2,6 +2,23 @@
   "site": "News Orbit Global",
   "articles": [
     {
+      "slug": "beirut-hezbollah-rally-shooting-one-killed-23-injured",
+      "headline": "One killed, 23 injured in shooting after Hezbollah rally in Beirut",
+      "category": "World",
+      "date": "Monday, December 21, 2026",
+      "image": "images/beirut-hezbollah-rally-shooting-one-killed-23-injured.jpg",
+      "summary": "One person was killed and 23 injured in gunfire after a Hezbollah rally in Beirut; the army arrested a suspected shooter and the prime minister ordered an expedited investigation.",
+      "body": [
+        "One person was killed and 23 others were injured when gunfire broke out in Beirut shortly after a mass anti-government rally by supporters of Hezbollah, Lebanese officials and the Lebanese Red Cross said, in an incident that deepened fears of sectarian friction in the capital.",
+        "The shooting happened in the Kola neighbourhood as crowds were returning from a rally that had brought tens of thousands of Hezbollah supporters into central Beirut on Sunday. Al Jazeera, citing a Lebanese Red Cross source, reported that the number of injured had risen to 23, while security sources confirmed one death. Reuters, citing two security officials, earlier reported one person killed and three wounded near a Sunni-majority neighbourhood, before the casualty count was updated.",
+        "Lebanon's army said it had arrested the suspected shooter. Prime Minister Nawaf Salam addressed the nation after the attack and, according to the state National News Agency, asked the public prosecutor, Judge Ahmad Rami al-Hajj, to expedite the investigation into the detained suspect.",
+        "The rally was the largest yet in nearly three weeks of protests organised by Hezbollah against the government's efforts to disarm the group and to refer a case involving the seizure of explosives to Lebanon's highest national security court. Hezbollah leader Naim Qassem told supporters the protest movement had 'no limits' and called for the expulsion of the United States ambassador to Lebanon, claims the Lebanese presidency rejected.",
+        "Residents had worried before the march that the gathering, filling the main squares near the government's headquarters, could spark friction with adjacent Sunni and Christian areas. After the shooting, the army blocked off many roads in the area while security forces searched for any other suspects and worked to keep rival crowds apart.",
+        "For many Beirut residents, the shooting revived memories of past rounds of street violence that began with rival demonstrations and quickly spread beyond the original protest route. Shopkeepers in mixed neighbourhoods closed early, families kept children indoors, and local leaders appealed for calm while the army reinforced checkpoints around the capital. The incident also raises pressure on the government to show it can protect peaceful assembly without allowing armed confrontations, at a moment when Lebanon is already strained by economic hardship, regional war and an unresolved dispute over Hezbollah's weapons.",
+        "The violence underlines how tense Lebanon's political standoff has become, with the government pressing ahead with its disarmament agenda while Hezbollah mobilises its base in the streets. Authorities have not yet released the identity of the person killed, the condition of the 23 injured, or a motive for the shooting, and the investigation ordered by the prime minister is continuing."
+      ]
+    },
+    {
       "slug": "sharjah-truck-bus-crash-12-killed-31-injured",
       "headline": "Truck-bus crash in Sharjah kills 12, injures 31",
       "category": "World",
