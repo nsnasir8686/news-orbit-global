@@ -2,6 +2,25 @@
   "site": "News Orbit Global",
   "articles": [
     {
+      "body": [
+        "The United States has approved a possible $12 billion sale to Saudi Arabia of a ballistic missile warning and satellite communications system, the US State Department announced on Monday, as fighting between the kingdom and Yemen's Iran-aligned Houthis intensifies, Reuters reported.",
+        "In a formal congressional notification dated December 21, the State Department said it had made a determination approving a possible Foreign Military Sale to the Government of the Kingdom of Saudi Arabia for a Ballistic Missile Warning and Satellite Communications System and related equipment, with an estimated sale price of $12 billion. The department said it delivered the required certification notifying Congress of the possible sale on December 18, 2026.",
+        "Saudi Arabia has requested to buy ballistic missile warning satellites and satellite ground control stations, together with communications security devices identified in the notification as KG-255XJ, KI-103, KGR-42 and KI-18, as well as other communications equipment. The package also covers spare parts, consumables and accessories, repair and return support, software, publications and technical documentation, and warranties.",
+        "Beyond the hardware, the proposed sale includes personnel training and training equipment, satellite support services, and US Government and engineering, technical and logistics support services, along with other related elements of logistics and program support, according to the State Department notification, transmittal number 26-107.",
+        "Washington framed the package as a step that would strengthen a close partner in a volatile region. The department said the proposed sale will contribute to the foreign policy goals and national security objectives of the United States by improving the security of a Major Non-NATO Ally, a designation Saudi Arabia holds.",
+        "The approval comes while Saudi Arabia faces continuing missile and drone threats linked to the war in Yemen. Reuters and other outlets reporting the announcement noted that fighting between the kingdom and the Houthis has intensified, with recent Houthi attacks on Saudi targets and Saudi air defences intercepting incoming drones and missiles. An early-warning satellite network is intended to detect ballistic missile launches sooner and give air-defence units and command centres more time to respond, while protected satellite communications are meant to keep military units connected even if ordinary networks are disrupted.",
+        "Approval of a possible sale is not the same as a completed contract. The congressional notification is a required step in the US foreign military sales process, and the final configuration, price and delivery schedule can still change during negotiations. The State Department said the principal contractor will be selected through competitive procurement conducted by the US Government in accordance with the Federal Acquisition Regulation, meaning no single company has yet been named to build and supply the system.",
+        "The announcement was reported on Tuesday by Reuters and confirmed in the State Department's own published notification, with Arab News, Anadolu Agency, Gulf News, Dawn and The Straits Times also reporting the $12 billion figure, the December 18 congressional certification and the list of requested equipment. None of the reports said when the satellites or ground stations would be delivered, and the State Department did not publish a delivery timetable.",
+        "For Riyadh, the system would add a space-based layer to defences that already rely heavily on ground-based radar and interceptor missiles. For Washington, the sale deepens defence ties with Saudi Arabia at a moment when missile and drone attacks across the Gulf and Red Sea region have repeatedly tested air defences. What happens next will depend on contract negotiations, the competitive selection of a contractor, and how the regional fighting develops while the system is built."
+      ],
+      "category": "World",
+      "date": "Tuesday, December 22, 2026",
+      "headline": "US approves $12 billion missile-warning satellite system for Saudi Arabia",
+      "image": "images/us-approves-12-billion-saudi-ballistic-missile-warning-satellite-system.jpg",
+      "slug": "us-approves-12-billion-saudi-ballistic-missile-warning-satellite-system",
+      "summary": "The United States has approved a possible $12 billion sale of ballistic missile warning satellites and satellite communications equipment to Saudi Arabia as fighting with Yemen's Iran-aligned Houthis intensifies."
+    },
+    {
       "slug": "india-antitrust-watchdog-examine-meta-whatsapp-blocking-rival-ai-agents",
       "headline": "India antitrust watchdog to examine Meta over WhatsApp blocking rival AI agents",
       "category": "Technology",
