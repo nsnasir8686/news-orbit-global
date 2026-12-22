@@ -2,6 +2,23 @@
   "site": "News Orbit Global",
   "articles": [
     {
+      "slug": "yemen-more-than-13000-killed-2026-acled",
+      "headline": "More than 13,000 killed in Yemen this year, up from 3,000 last year: ACLED",
+      "category": "World",
+      "date": "Tuesday, December 22, 2026",
+      "image": "images/yemen-more-than-13000-killed-2026-acled.jpg",
+      "summary": "More than 13,000 people have been reported killed in Yemen this year, more than four times last year's toll, according to the Armed Conflict Location & Event Data Project (ACLED), with Taiz and Lahij accounting for most deaths.",
+      "body": [
+        "More than 13,000 people have been reported killed in Yemen this year, up from about 3,000 last year, according to the Armed Conflict Location & Event Data Project (ACLED), in a stark measure of how sharply the country's war has escalated during 2026. The figure, reported on Tuesday, covers both fighters and civilians and is based on ACLED's tracking of reported conflict events across the country.",
+        "Most of the deaths were recorded in the Taiz and Lahij governorates, with 5,582 and 3,454 people reported killed respectively. Another 1,075 deaths were reported in Marib, another long-contested front. Explosions and battles accounted for most of the deaths, ACLED said, underscoring that the toll has been driven by sustained ground fighting and explosive violence rather than a single mass-casualty incident.",
+        "ACLED said it gathers data on Yemen from media reports and local partners, as well as from the United Nations, international monitoring groups and local human rights organisations. Its researchers triangulate reported death counts and use the most conservative figure available, unless more recent or verified information is released, a method intended to avoid double-counting or relying on inflated claims by parties to the conflict. Even on that conservative basis, the 2026 toll is more than four times the level recorded last year.",
+        "The new figures come as fighting around Taiz has remained intense in recent days. Yemen's internationally recognised government-aligned forces said this week that 178 Houthi fighters were killed or wounded in fighting on several fronts in Taiz, a claim that could not be independently verified. Taiz, a major city in southwestern Yemen, has been divided by front lines for years, and its surrounding districts have repeatedly seen shelling, drone strikes and ground clashes.",
+        "The humanitarian backdrop makes the death toll still graver. United Nations agencies have warned that renewed hostilities since August have worsened an already severe crisis, with millions of people needing assistance and large-scale displacement reported in western Yemen. Health officials have separately recorded thousands of conflict-related casualties since the latest escalation, including large numbers of wounded, while hospitals and health facilities have themselves been affected by the fighting. Those health-system counts use different methods and time periods from ACLED's event-based tally, so the figures are not directly interchangeable, but both point in the same direction: a major intensification of violence during 2026.",
+        "Yemen has been at war for more than a decade, with the Houthi movement controlling much of the north, including the capital Sanaa, and the internationally recognised government and allied forces holding other areas, particularly in the south and east. Periods of relative calm in earlier years had raised hopes of a negotiated settlement, but the sharp rise in reported deaths this year suggests those hopes have receded as front lines in Taiz, Lahij and Marib have become far more lethal.",
+        "For civilians, the consequences extend well beyond the battlefield. Displacement, damaged health services, food insecurity and the risk from explosive remnants of war continue to affect communities close to the front lines. With more than 13,000 deaths already reported this year and fighting still under way, aid groups warn that without a sustained reduction in hostilities, Yemen's human cost in 2026 will keep climbing into the new year."
+      ]
+    },
+    {
       "slug": "india-coal-mine-rescue-10th-day-50-bodies-located-families-clash",
       "headline": "India coal mine rescue enters 10th day: 50 bodies located, families clash with police",
       "category": "World",
