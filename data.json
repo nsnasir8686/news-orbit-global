@@ -2,6 +2,25 @@
   "site": "News Orbit Global",
   "articles": [
     {
+      "slug": "spacex-catches-super-heavy-booster-starship-flight-16-double-catch",
+      "headline": "SpaceX catches Super Heavy booster in Starship Flight 16, eyes historic double catch",
+      "category": "World",
+      "date": "Tuesday, December 22, 2026",
+      "image": "images/spacex-catches-super-heavy-booster-starship-flight-16-double-catch.jpg",
+      "summary": "SpaceX caught its Super Heavy booster with the launch tower's mechanical arms during Starship's 16th test flight, completing phase one of a historic double-catch attempt as the upper stage circles Earth with 24 Starlink satellites deployed.",
+      "body": [
+        "SpaceX has successfully caught its Super Heavy booster with the mechanical arms of its launch tower during Starship's 16th test flight, completing the first half of an ambitious attempt to recover both stages of the giant rocket system in a single mission. The company announced the result with a short message: \"Super Heavy has been caught by Mechazilla!\" — its nickname for the tower's catching arms.",
+        "The flight lifted off on Monday from SpaceX's Starbase facility in South Texas. After the two stages separated in a hot-staging manoeuvre, in which Starship's Raptor engines ignited while still attached, the Super Heavy booster turned back towards the launch site, descended under power and was caught in mid-air beside the tower only minutes after liftoff.",
+        "The catch is a central part of SpaceX's plan to make Starship fully reusable. Instead of landing on legs or splashing down in the sea, the booster returns to the same tower that launched it, where two large arms — often called chopsticks — close around it and hold it suspended. Recovering the booster this way is meant to allow faster inspection, refuelling and relaunch, cutting the cost of each flight.",
+        "Monday's success follows a setback on the previous test, Flight 15, when SpaceX caught the upper-stage Starship for the first time but could not recover the booster, which diverted to a splashdown in the Gulf after its boostback burn ended early. For Flight 16, the company said it had applied fixes and kept more propellant in reserve for the boostback burn, and this time the booster made it back to the tower.",
+        "While the booster was being caught, the upper-stage Starship continued into orbit carrying 24 next-generation Starlink satellites, which it deployed during the flight. The spacecraft is expected to remain in orbit for around 22 hours before attempting its own return to Starbase on Tuesday, when SpaceX will try to catch it with the same tower arms — but only if systems checks show the attempt can be made safely.",
+        "If that second catch succeeds, Flight 16 would become the first mission in which both the booster and the upper stage of Starship are recovered at the launch tower, a milestone SpaceX has been working towards through its rapid series of test flights. Even if the ship cannot be caught, the booster recovery alone marks progress for the latest version of the vehicle.",
+        "The launch had originally been planned for Sunday but was called off after a propellant leak was detected at the launch pad. SpaceX said the problem involved a ground-side methane leak that was fixed overnight, clearing the way for Monday's flight.",
+        "Starship, standing about 124 metres tall with its booster, is the largest rocket system ever flown, and SpaceX intends to use it for satellite deployment, missions to the Moon and, eventually, Mars. Each test flight is designed to gather data on reusability, heat-shield performance and operations, with the company aiming to increase flight frequency as the system matures.",
+        "For now, attention turns to the upper stage still circling Earth. Its planned return on Tuesday will decide whether Flight 16 is remembered as a successful booster recovery — or as the first complete double catch in Starship's history."
+      ]
+    },
+    {
       "slug": "nasa-chief-space-force-protection-moon-missions-threatening-assets",
       "headline": "NASA chief says moon missions need Space Force protection amid 'threatening assets'",
       "category": "World",
