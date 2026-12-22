@@ -2,6 +2,26 @@
   "site": "News Orbit Global",
   "articles": [
     {
+      "slug": "india-antitrust-watchdog-examine-meta-whatsapp-blocking-rival-ai-agents",
+      "headline": "India antitrust watchdog to examine Meta over WhatsApp blocking rival AI agents",
+      "category": "Technology",
+      "date": "Tuesday, December 22, 2026",
+      "image": "images/india-antitrust-watchdog-examine-meta-whatsapp-blocking-rival-ai-agents.jpg",
+      "summary": "India's competition regulator will examine allegations that Meta abused WhatsApp's dominant position by blocking rival AI agents days before launching its own Muse assistant in its biggest market.",
+      "body": [
+        "India's antitrust watchdog will examine allegations that Meta abused its dominant position in the country by blocking rival artificial intelligence agents on WhatsApp, according to documents reported by Reuters on Tuesday, in the latest regulatory challenge for the company in its biggest market.",
+        "The scrutiny by the Competition Commission of India, known as the CCI, follows a confidential filing on December 19 by the non-profit group Together We Fight Society. The group accuses Meta of abusing its dominant position and is seeking an interim order that would lift the ban on rival agents while the review is under way, Reuters reported.",
+        "The timing is central to the complaint. Rival AI agents were blocked from WhatsApp on December 14, and Meta's own AI agent, Muse, entered India two days later, on December 16. The filing argues that by reserving that position for Muse, Meta converts a network built by its users for messaging into an advantage in a different market.",
+        "Meta blocked general-purpose AI assistants in most countries last week as it began enforcing a policy first set out in updated WhatsApp Business Solution Terms in October 2025. Under those terms, providers whose main service is AI are barred from using the WhatsApp Business API, the interface through which businesses message users, while ordinary support chatbots attached to a real business service remain allowed.",
+        "Meta has drawn a technical line between its own assistant and its rivals. Muse, the company says, is built natively into WhatsApp rather than routed through the Business API, which is the product the policy covers. Critics say that distinction gives Meta's own agent a place inside the world's most popular messaging app that competitors cannot match.",
+        "The Indian government is also preparing to question the company. Union Electronics and IT Minister Ashwini Vaishnaw said on Friday that the Centre will call Meta to discuss why it came up with what he called a restrictive policy, and he asked the Ministry of Electronics and Information Technology to examine the matter and hold talks with the company, according to Indian media reports. No meeting date has been announced and no government order has been issued.",
+        "India matters enormously in this dispute because WhatsApp has more than 500 million users in the country, making it the platform's largest market. Muse launched there inside WhatsApp and on iOS with partners including food and travel services, offering to shop, book travel and manage email and schedules through chat.",
+        "The same policy has drawn antitrust scrutiny in the European Union, Brazil and Britain. In the United Kingdom, the Competition and Markets Authority issued interim measures on December 14 under which Meta must let rival AI agents operate on WhatsApp during its investigation, a contrast complainants in India have pointed to when arguing that exclusion there is a commercial choice rather than a technical necessity.",
+        "Meta and the CCI are already in court over WhatsApp. In November 2024 the regulator fined Meta 213.14 crore rupees over the app's 2021 privacy policy, a penalty upheld by an appellate tribunal and now before the Supreme Court. The new complaint tests whether India's competition authorities will treat access for AI assistants inside a dominant messaging app as a gatekeeper issue.",
+        "Reuters said Meta did not respond to its queries, and that the CCI, rival agent Instinct and Together We Fight Society also did not respond to requests for comment. A complaint is not a finding: the regulator must still decide whether a deeper investigation is warranted, weighing market definition, dominance, effects on competition and harm to consumers and businesses. Until the CCI or the IT ministry acts, rival agents remain off WhatsApp in India while Muse remains on it."
+      ]
+    },
+    {
       "slug": "spacex-catches-super-heavy-booster-starship-flight-16-double-catch",
       "headline": "SpaceX catches Super Heavy booster in Starship Flight 16, eyes historic double catch",
       "category": "World",
