@@ -2,6 +2,24 @@
   "site": "News Orbit Global",
   "articles": [
     {
+      "body": [
+        "Nearly 430,000 people have been displaced across Yemen since the beginning of August, and the number continues to grow week on week, the United Nations Office for the Coordination of Humanitarian Affairs (OCHA) has warned, in one of the starkest measures yet of how fast the country's war is again uprooting families.",
+        "Taiz governorate, Yemen's most populous region, remains one of the most affected areas, OCHA said in its latest update. The new wave of displacement comes on top of the more than 5.2 million people who were already internally displaced before the recent escalation, deepening a humanitarian crisis that aid agencies say is now among the most underfunded in the world relative to its scale.",
+        "The warning came as 18 non-governmental organisations issued a joint statement calling for urgent action to protect civilians. The groups cited the open-source Civilian Impact Monitoring Project, which reported that more than 1,100 civilians were killed or injured in November alone — the highest monthly toll recorded since monitoring began in 2018.",
+        "In Taiz City, essential services are under growing threat. Hospitals and water systems face critical fuel shortages that are putting emergency surgery, intensive care units, kidney dialysis and drinking-water supplies at risk, OCHA said. For families already struggling to survive, the cost of staying alive is climbing sharply: between September and December, petrol prices rose by 270 per cent, cooking gas by 300 per cent, and the price of flour doubled.",
+        "The aid operation itself is being squeezed. Insecurity, road closures and unreliable communications continue to hamper the response, and United Nations Humanitarian Air Service flights have been suspended since 20 December because clearances have not been granted — following an earlier suspension at the beginning of December. Each interruption delays rotations and deployments, making it harder to keep the response staffed, OCHA said, urging that clearances be granted so the air service can operate predictably.",
+        "Despite the obstacles, humanitarian partners — 57 organisations, almost half of them Yemeni — have reached more than 380,000 displaced people with emergency assistance within the first 72 hours of their displacement since the beginning of August. In Taiz governorate alone, some 348,000 people have received cash or vouchers to help meet their basic needs.",
+        "OCHA called on all parties to protect civilians and the essential services they depend on, and to allow the rapid and unimpeded passage of humanitarian relief. It also renewed its appeal to donors for urgent and flexible funding, noting that Yemen's 2026 humanitarian plan is funded at just over 25 per cent — one of the lowest levels in the world for an operation of this scale.",
+        "With displacement still rising every week, fuel shortages threatening hospitals in Taiz and aid flights grounded, agencies warn that without fresh funding and safe access, the number of Yemenis forced from their homes will keep climbing into the new year."
+      ],
+      "category": "Middle East",
+      "date": "Wednesday, December 23, 2026",
+      "headline": "Nearly 430,000 displaced in Yemen since August as Taiz services near collapse, UN says",
+      "image": "images/yemen-430000-displaced-since-august-un-taiz-services.jpg",
+      "slug": "yemen-430000-displaced-since-august-un-taiz-services",
+      "summary": "Nearly 430,000 people have been displaced across Yemen since the beginning of August and the number keeps growing every week, the UN humanitarian office OCHA has warned, with Taiz governorate among the hardest hit."
+    },
+    {
       "slug": "us-orders-4440-somali-refugees-leave-february-15-deportation",
       "headline": "US orders 4,440 Somali refugees to leave by February 15 or face deportation",
       "category": "USA",
