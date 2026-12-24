@@ -2,6 +2,23 @@
   "site": "News Orbit Global",
   "articles": [
     {
+      "slug": "dutch-court-orders-meta-halt-smart-glasses-sales-privacy",
+      "headline": "Dutch court orders Meta to halt smart glasses sales over privacy fears",
+      "category": "World",
+      "date": "2026-12-25",
+      "summary": "A Dutch court has ordered Meta to immediately stop selling its smart glasses in the Netherlands, ruling the devices enable covert filming, and barred the company from using recordings of Dutch residents to train AI models.",
+      "image": "images-dutch-court-orders-meta-halt-smart-glasses-sales-privacy.jpg",
+      "body": [
+        "A court in the Netherlands has ordered US technology giant Meta to immediately halt sales of its camera-equipped smart glasses in the country, ruling that the devices pose an unacceptable threat to privacy by enabling widespread covert filming. The Amsterdam District Court issued the interim ruling on Thursday in a civil case brought by Dutch consumer and digital rights groups.",
+        "The court also barred Meta from processing recordings of people living in the Netherlands or using such material to train artificial intelligence models. Meta faces penalties of 100,000 euros, about $107,000, per day for non-compliance starting January 18, capped at 10 million euros. The decision is one of the farthest-reaching restrictions yet placed on camera-equipped smart glasses anywhere in the world.",
+        "In a summary of its ruling, the court said the discreet design of the glasses, which resemble ordinary eyewear, together with a recording light that is not sufficiently reliable, makes it easier to film people without their knowledge. The judges said it was sufficiently plausible that the glasses are used to record others without their knowledge, creating a risk of large-scale and systematic infringements of personal privacy.",
+        "Although individual users remain responsible and liable for unlawful conduct, the court held that Meta remains responsible for offering the glasses without sufficiently effective safeguards to protect the privacy of others. The case was brought by the Dutch consumer association Consumentenbond together with the digital rights organisations Offlimits and The Firewall, which described the ruling as an important precedent.",
+        "The groups had argued that, by allowing users to record others without their knowledge or consent, the devices violated European privacy law. Their lawsuit came days after the Dutch privacy watchdog, the Autoriteit Persoonsgegevens, urged consumers not to buy smart glasses after testing several models available in the Netherlands. The court, however, dismissed claims against Meta's eyewear partner EssilorLuxottica, which manufactures and distributes the Ray-Ban and Oakley smart glasses, saying the campaigners had failed to substantiate their allegations against it. It also rejected a request to force changes to glasses already sold.",
+        "Meta said it would appeal, stating that the ruling was based on an incorrect assessment of how its products and privacy protections work. The company has been pushing smart glasses as a mass-market product, and the Dutch decision could encourage tougher enforcement of European privacy rules against Meta and its rivals as regulators in several countries consider restrictions on camera-equipped eyewear.",
+        "For now, the order applies only in the Netherlands, and no worldwide ban has been announced. But consumer and rights groups say the judgment sets a precedent that could shape how courts elsewhere in Europe treat covert recording by wearable devices. — News Orbit Global"
+      ]
+    },
+    {
       "slug": "damascus-taxi-explosion-three-killed-seven-injured-mezzeh",
       "headline": "Three killed, seven injured as taxi explodes in Damascus embassy district",
       "category": "World",
