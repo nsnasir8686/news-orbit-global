@@ -2,6 +2,24 @@
   "site": "News Orbit Global",
   "articles": [
     {
+      "body": [
+        "Christmas Eve began without its usual festive glow for residents of more than 250,000 US households, who woke up without electricity as the holiday travel rush kicked off. According to PowerOutage.us, which tracks live utility outages nationwide, more than 250,000 electricity customers were without power at various points by mid-morning on Thursday. Other trackers put the total even higher during the afternoon, at more than 255,000 outages across the country, showing how fluid the figures remained as crews restored service in some areas while new damage was reported in others.",
+        "The strain on the power grid arrived amid a major cross-country storm system that first slammed the West Coast on Sunday, dumping heavy snow and blizzard-like conditions across the upper Midwest and Great Lakes. By late Wednesday and into Thursday morning, the tempest barrelled eastward, drenching the East Coast in torrential rain and whipping up punishing winds.",
+        "The blackouts stretched from the Pacific Northwest to the East Coast. New York and Connecticut accounted for the largest shares of affected customers at several points during the day, with tens of thousands of outages in each state, alongside lingering outages in Washington state from earlier snowfall and significant numbers in Michigan, New Jersey and Maine. The figures shifted by the hour as utilities deployed crews and new damage came to light.",
+        "Torrential rain and strong wind gusts tracking at or near 50 to 60 miles per hour (80 to 97 kilometres per hour) in large pockets along the East Coast, alongside blizzard conditions further inland, drove most of the disruptions, simultaneously battering the power grid and snarling peak holiday travel. Whiteouts had reportedly shut down key Iowa interstates earlier in the week, including I-80, I-35 and I-880, while lashing winds and heavy downpours prompted at least three Federal Aviation Administration ground stops by Thursday morning.",
+        "East Coast hubs logged hundreds of flight cancellations, with the brunt of the disruption hitting New York's LaGuardia Airport, John F Kennedy International, Newark and Boston Logan. At least 13,000 delays and nearly 1,000 cancellations were logged nationwide since Wednesday, according to FlightAware, with later updates counting more than 500 cancellations on Thursday alone.",
+        "Travellers who tried to dodge steep airfares by driving did not fare much better. Throughout the week, flash flood warnings and downpours of up to five centimetres (two inches) of rain per hour hampered road trips for millions of drivers across stretches of the I-95 corridor, the nearly 1,920-mile (3,090-kilometre) East Coast highway that runs from Miami all the way up to the Canadian border at Houlton, Maine.",
+        "The deluge pushed New York City and Philadelphia into record-breaking territory this Christmas Eve, eclipsing daily rainfall benchmarks that had stood since 2003 before noon on Thursday. By late Thursday morning, Central Park had logged 4.57 centimetres (1.78 inches) of rain, while Philadelphia International Airport hit 4.77 centimetres (1.88 inches), with additional rounds of heavy rain still moving up the vital I-95 artery.",
+        "The inclement weather is likely to complicate the journey home for the more than 121 million people expected to travel back after the holiday weekend, with slick roads and delays likely to persist well into next week after the heaviest snow tapers off. Utilities across the East Coast and Pacific Northwest said crews were working around the clock, though the treacherous conditions and damage sustained by local infrastructure could mean full restoration in the hardest-hit states stretches into Christmas Day and well into the weekend."
+      ],
+      "category": "World",
+      "date": "2026-12-25",
+      "headline": "More than 250,000 US homes without power as Christmas Eve storm snarls travel",
+      "image": "images-us-storm-250000-homes-without-power-christmas-eve.jpg",
+      "slug": "us-storm-250000-homes-without-power-christmas-eve",
+      "summary": "More than 250,000 US households woke up without electricity on Christmas Eve as a massive cross-country winter storm battered the power grid, grounded flights and snarled holiday travel from the Pacific Northwest to the East Coast."
+    },
+    {
       "slug": "israeli-strikes-hit-gaza-city-industrial-residential-buildings",
       "headline": "Israeli strikes hit industrial and residential buildings in Gaza City",
       "category": "World",
