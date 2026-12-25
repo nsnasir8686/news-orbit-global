@@ -2,6 +2,24 @@
   "site": "News Orbit Global",
   "articles": [
     {
+      "slug": "south-korea-ai-hack-860000-travellers-data",
+      "headline": "Suspected AI hack exposes data of 860,000 travellers to South Korea",
+      "category": "International",
+      "date": "2026-12-26",
+      "image": "images-south-korea-ai-hack-860000-travellers-data.jpg",
+      "summary": "South Korea's customs agency says a suspected AI-powered cyberattack breached its online declaration system for travellers, potentially exposing the personal data of an estimated 860,000 people, including names, birth dates and partial passport numbers.",
+      "body": [
+        "South Korea's customs agency said on Friday that a suspected AI-powered cyberattack had breached its online declaration system for travellers, potentially exposing the personal data of an estimated 860,000 people. The Korea Customs Service said it detected abnormal access to the website on Tuesday, December 22, and immediately took emergency security measures to block it.",
+        "The agency said it was still investigating the exact scale of the breach and how it took place. The potentially exposed data, collected over a period of about five years, includes names, dates of birth, the first three characters of passport numbers, customs declaration details, the number of accompanying family members and whether the person was a crew member. The final six digits of the nine-digit passport numbers were masked, the agency said.",
+        "The online travel customs declaration website allows travellers entering South Korea to declare goods they are carrying so that they do not have to complete paper forms at airports. Because the system holds identity and travel details, a breach of this size raises fears of identity theft and phishing attacks targeting travellers.",
+        "So far, no one has been identified as being behind the attack, nor has the agency explained why it believed artificial intelligence was used. The customs agency held an emergency meeting on Thursday and formed a response team. It has also requested a joint inspection of its systems by the National Intelligence Service and the Korea Internet and Security Agency.",
+        "The incident is the latest in a series of hacking cases to hit South Korea, one of the world's most digitally connected countries. In recent months, major South Korean companies and public institutions have reported large-scale data breaches, prompting public concern over cybersecurity and calls for stronger protection of personal information.",
+        "Authorities said the investigation is continuing and that further details would be released once the scale of the exposure is confirmed. Travellers who used the online declaration system have been advised to remain alert for suspicious messages or calls asking for personal or financial information, a common tactic after large data leaks.",
+        "Cybersecurity experts say AI tools can help attackers automate probing of websites, guess credentials and find weaknesses far faster than before, making public-facing government portals a growing target. South Korea's government has pledged tougher security reviews for systems holding citizens' and visitors' data.",
+        "Officials stressed that customs declarations at airports are continuing normally and that the online system has been secured while the joint inspection proceeds."
+      ]
+    },
+    {
       "slug": "pakistan-closes-al-jazeera-islamabad-office",
       "headline": "Pakistan shuts Al Jazeera's Islamabad office after permit lapse",
       "category": "International",
