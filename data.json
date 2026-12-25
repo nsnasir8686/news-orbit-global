@@ -2,6 +2,21 @@
   "site": "News Orbit Global",
   "articles": [
     {
+      "slug": "canada-cash-demand-surges-cyberattack-warning-branches-short",
+      "headline": "Canada cash demand surges after cyberattack warning, some branches run short",
+      "category": "International",
+      "date": "2026-12-26",
+      "image": "images-canada-cash-demand-surges-cyberattack-warning-branches-short.jpg",
+      "summary": "Canadians are withdrawing more cash than usual after Ottawa advised households to keep emergency money at home in case a cyberattack disrupts banking. The Bank of Canada says it has enough notes, but some branches have run short of small bills.",
+      "body": [
+        "Demand for cash has jumped across Canada after the federal government advised citizens to keep a modest amount of money on hand in case a cyberattack disrupts online banking and payment systems. The Bank of Canada has confirmed that demand for banknotes from financial institutions is running above regular holiday levels, while insisting it has adequate cash to meet the increase and is actively supplying banks.",
+        "Some customers have reported being unable to withdraw the exact amounts they wanted, or being told branches did not have enough cash on hand, particularly small denominations such as five, ten and twenty dollar bills. Cash machine operators have also reported a clear increase in withdrawals. Bill Eaton, president of RapidCash, which operates around 2,000 cash machines across Canada, told the BBC the situation was a logistics issue rather than a bank run or a solvency problem, noting that deliveries take longer to catch up during Christmas week.",
+        "The surge followed federal guidance published on 15 December advising households to prepare for disruption to banking, communications and other essential services, including keeping emergency cash in small bills and supplies for 72 hours. Bank of Canada Governor Tiff Macklem gave similar advice the same day, warning that artificial intelligence makes cyberattacks faster, cheaper and more sophisticated. Prime Minister Mark Carney also suggested keeping a modest amount of cash, later clarified as enough to buy about three days of essentials.",
+        "Anxiety deepened when the Canada Deposit Insurance Corporation stated that its coverage does not extend to money lost through fraud, theft or a cyberattack. The corporation later apologised for any confusion and clarified that eligible deposits remain protected if a member institution fails, including as a result of a cyberattack. The Canadian Bankers Association said banks routinely forecast cash demand and work to keep branches and ATMs stocked, and that safeguards exist to protect funds and restore services after a disruption.",
+        "Economists say shortages are likely to be short-lived and localised rather than nationwide, as branches restock from the central bank. Still, the episode shows how quickly official preparedness advice can change public behaviour when trust in digital systems is shaken. Officials continue to stress that the guidance is preparation, not notice of an imminent attack, and warn that keeping large amounts of cash at home carries its own risks, including theft. Sources: BBC, Canadian Press/Global News reporting. — News Orbit Global"
+      ]
+    },
+    {
       "slug": "china-launches-three-yaogan-51-remote-sensing-satellites",
       "headline": "China launches three Yaogan-51 remote-sensing satellites on Long March-2C",
       "category": "International",
