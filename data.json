@@ -2,6 +2,21 @@
   "site": "News Orbit Global",
   "articles": [
     {
+      "slug": "china-launches-three-yaogan-51-remote-sensing-satellites",
+      "headline": "China launches three Yaogan-51 remote-sensing satellites on Long March-2C",
+      "category": "International",
+      "date": "2026-12-26",
+      "image": "images-china-launches-three-yaogan-51-remote-sensing-satellites.jpg",
+      "summary": "China has launched three Yaogan-51 remote-sensing satellites from the Xichang Satellite Launch Center in Sichuan province. The satellites, designated 01 to 03, lifted off aboard a Long March-2C rocket late on Thursday and entered their preset orbits successfully, state media reported.",
+      "body": [
+        "China has successfully launched a new group of remote-sensing satellites from the Xichang Satellite Launch Center in the southwestern province of Sichuan, state news agency Xinhua reported. The satellites, designated 01 to 03 of the Yaogan-51 group, lifted off at 10:27 p.m. Beijing time on Thursday aboard a Long March-2C carrier rocket and entered their preset orbits successfully.",
+        "According to Xinhua, the satellites will primarily be used to conduct scientific experiments and monitor the electromagnetic environment. That is the standard description Beijing gives for this satellite group, and officials have released no detail on the sensors aboard the spacecraft, their resolution, or their exact orbits beyond confirming that they reached their planned paths. Independent launch trackers classify the payload as a government remote-sensing mission in low Earth orbit.",
+        "The launch was the 689th mission of China's Long March carrier rocket series, underlining the pace of the country's space programme. Specialist reporting identifies this as the second deployment of the Yaogan-51 series, following a trio launched in November, with the spacecraft built by the China Academy of Space Technology. At least three more satellites in the series, designated 04 to 06, have yet to fly, so the constellation is still being built out and further launches are expected, although no date for the next group has been announced.",
+        "Yaogan, which means 'remote sensing' in Chinese, is the name given to a wide family of Chinese satellites with different Earth-observation and experimental objectives. The Yaogan-51 group is distinguished by its announced focus on scientific research and electromagnetic-environment monitoring rather than conventional optical or radar imaging, though the detailed capabilities of the spacecraft have not been disclosed by China.",
+        "The three new satellites will now undergo commissioning alongside the November group before beginning their planned in-orbit operations and scientific experiments. The mission adds to a rapid run of Chinese launches as the year draws to a close, and whether another Yaogan mission flies before the end of the year remains unconfirmed. Sources: Xinhua, ECNS/China News Service, China Daily."
+      ]
+    },
+    {
       "slug": "south-africa-influencer-sbahle-mpisane-stabbed-dead-johannesburg",
       "headline": "South African influencer Sbahle Mpisane, 33, found stabbed to death in Johannesburg",
       "category": "International",
