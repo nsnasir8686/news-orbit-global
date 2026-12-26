@@ -2,6 +2,23 @@
   "site": "News Orbit Global",
   "articles": [
     {
+      "slug": "congo-ebola-death-toll-passes-7021-worst-outbreak",
+      "headline": "Congo Ebola death toll passes 7,021 in country's worst outbreak",
+      "category": "International",
+      "date": "2026-12-26",
+      "image": "images-congo-ebola-death-toll-passes-7021-worst-outbreak.jpg",
+      "summary": "The Ebola outbreak in the Democratic Republic of Congo has killed 7,021 people out of nearly 14,000 confirmed cases, government data showed on Saturday, as the disease outpaces containment efforts in the country's worst outbreak on record.",
+      "body": [
+        "The death toll from the Ebola outbreak in the Democratic Republic of Congo has surpassed 7,000, government data showed on Saturday, as the disease continues to outpace containment efforts in what has become the worst outbreak in the country's history and the fastest-growing Ebola epidemic ever documented.",
+        "Congo's Health Ministry said 7,021 people have died out of 13,946 confirmed cases across eight provinces. That is up sharply from 6,635 deaths and 13,278 confirmed cases recorded on December 15, meaning nearly 400 more people died in the space of about eleven days. Another 3,921 people have recovered, according to the ministry's figures.",
+        "The outbreak, Congo's 17th since Ebola was first identified in the country, was declared on May 15. It is caused by the rare Bundibugyo species of the virus, for which there is no approved vaccine or specific treatment, although clinical trials are under way. The absence of a proven vaccine has left health workers relying on isolation, contact tracing, safe burials and supportive care to slow transmission.",
+        "The case fatality ratio has risen steadily since the outbreak began, topping 50 percent earlier this month, meaning more than half of those confirmed infected have died. In North Kivu province, which now accounts for the majority of new infections, the ratio exceeds 60 percent in some areas, including the city of Beni, amid concerns over disease surveillance and access to medical care.",
+        "Four of the eight affected provinces are engulfed in violence, which has hindered the response by making it dangerous for medical teams to reach communities and for patients to reach treatment centres. Four other provinces — South Kivu, Nord-Ubangi, Sud-Ubangi and Bas-Uele — have gone 42 days without reporting new confirmed cases, a milestone toward being declared free of Ebola, but more than 90 percent of new infections are concentrated in conflict-hit Ituri and North Kivu.",
+        "A Reuters analysis of satellite imagery found that the official death toll may be largely underestimated in two of Congo's hardest-hit areas, suggesting the true scale of the epidemic could be considerably worse than government figures show. Documents reviewed by Reuters indicated that authorities in rebel-held eastern Congo had recorded far more cases and deaths in some areas than national figures listed, and the World Health Organization says it is working with the government to reconcile the data.",
+        "The Africa Centres for Disease Control and Prevention reported in its December 25 update that Congo remains the only country with active transmission. Even so, the outbreak is now second only to the 2014-2016 West African Ebola epidemic, which infected more than 28,600 people and killed more than 11,000 across Guinea, Liberia and Sierra Leone. Health officials warn that without sustained funding, security for response teams and community trust, the toll will keep climbing into the new year."
+      ]
+    },
+    {
       "slug": "brazil-retirement-home-fire-14-killed-porto-belo",
       "headline": "Christmas Day retirement home fire kills at least 14, injures eight in southern Brazil",
       "category": "International",
