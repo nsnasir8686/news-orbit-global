@@ -2,6 +2,24 @@
  "site": "News Orbit Global",
  "articles": [
   {
+   "slug": "china-vows-retaliation-us-ai-chip-export-controls",
+   "headline": "China vows retaliation as Trump prepares to sign AI chip curbs",
+   "category": "World",
+   "date": "2026-12-27",
+   "image": "images-china-vows-retaliation-us-ai-chip-export-controls.jpg",
+   "summary": "China has vowed resolute countermeasures if the United States enacts new legislation tightening restrictions on exports of advanced AI chips and chipmaking equipment. President Donald Trump says he will sign the bill despite earlier reservations, raising the risk of renewed trade tensions just after Washington and Beijing extended their trade truce.",
+   "body": [
+    "China has vowed to retaliate against new United States restrictions on chip exports that President Donald Trump is preparing to sign into law, warning that implementing them would cause major upheaval in global supply chains. Beijing's commerce ministry said on Friday it would take resolute countermeasures and firmly safeguard China's sovereignty, security and development interests, Reuters and AFP reported.",
+    "The legislation, passed with bipartisan support in Congress, tightens export controls on semiconductor chips vital to artificial intelligence, as well as on chipmaking equipment. It gives Congress more power over advanced chip exports, requires companies to track their chips to prevent smuggling, and mandates tighter restrictions on exports of chipmaking equipment to China by US allies.",
+    "Trump has said he will sign the bill, even though he previously opposed the restrictions as too broad and argued that exports of all but the most advanced chips should be allowed. He had hinted at using his veto but backed down after the bill passed with broad bipartisan support in both the House and the Senate. \"It was just delivered, but I'll be reading it tonight... you know I'll sign it,\" Trump said on Thursday.",
+    "China's commerce ministry said the bill would hamper technological development and stifle healthy competition. \"If implemented, the US legislation will inevitably cause major upheaval and chaos in global production and supply chains, for which the United States should bear full responsibility,\" the ministry said. Foreign ministry spokesman Guo Jiakun also criticised the legislation, and the Chinese Embassy in Washington called on the US to stop politicising and weaponising trade and technology issues.",
+    "Congress passed the curbs amid a scandal at Nvidia, the AI chip leader, over scrutiny of its dealings with China and allegations that high-end chips were diverted there in contravention of existing export restrictions. Under the new controls, Chinese companies, already largely cut off from direct access to the most powerful US AI chips, would also be shut out of data centres abroad and face further limits on access to high-precision chipmaking equipment made by firms such as Dutch giant ASML.",
+    "The dispute comes just after Washington and Beijing announced they were extending an uneasy trade truce by six months, to July 10. A senior Trump administration official said the chip legislation played no role in the extension, which does not cover export controls. China confirmed the extension on Thursday, but the chip bill has cast doubt over how long the calm will last.",
+    "Reuters reported earlier in the week that China was considering sweeping new restrictions on rare earth exports, including a possible outright ban, if the legislation became law. Rare earths are essential for products ranging from electric vehicles to defence equipment, and any Chinese move could hit supply chains far beyond the chip industry.",
+    "The bill could also strain ties with Japan and the Netherlands, home to major chipmaking equipment suppliers, and hurt sales at companies including Advanced Micro Devices, Broadcom and ASML. Asked about possible Chinese retaliation, Trump played down the risks, saying he believed the two sides would be in good shape and that he has a good relationship with China. Markets and technology firms will now watch whether Beijing turns its warning into concrete measures in the coming days."
+   ]
+  },
+  {
    "slug": "russia-stockpiling-missiles-massive-year-end-strike-zelenskyy",
    "headline": "Russia stockpiling missiles for massive year-end strike, Zelenskyy warns",
    "category": "World",
