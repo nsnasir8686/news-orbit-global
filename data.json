@@ -2,6 +2,22 @@
  "site": "News Orbit Global",
  "articles": [
   {
+   "slug": "congo-ebola-cases-pass-14000-deaths-7066",
+   "headline": "Congo Ebola cases pass 14,000 as deaths reach 7,066",
+   "category": "World",
+   "date": "2026-12-28",
+   "image": "images-congo-ebola-cases-pass-14000-deaths-7066.jpg",
+   "summary": "Confirmed Ebola cases in the Democratic Republic of Congo have passed 14,000, with 7,066 deaths since the outbreak was declared in May, government data show. The rare Bundibugyo strain has no approved vaccine or specific treatment.",
+   "body": [
+    "The number of confirmed Ebola cases in the Democratic Republic of Congo has exceeded 14,000, government data showed on Sunday, as the outbreak caused by the rare Bundibugyo virus continues to spread across the east of the country. The Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths, Reuters and the Associated Press reported.",
+    "Eight of the country's 26 provinces have been affected. The northeastern province of Ituri remains the epicentre, with more than 8,800 confirmed cases and a fatality rate of 48 percent. Neighbouring North Kivu province has recorded almost 4,400 cases, with a fatality rate of 57 percent, above the national average of about 50 percent. The figures were up from 13,946 cases and 7,021 deaths reported a day earlier, meaning 55 new cases and 45 deaths were added in a single day's update.",
+    "The outbreak is the second-deadliest Ebola epidemic on record, surpassed only by the West African epidemic of 2014 to 2016, which infected more than 28,600 people and killed over 11,000. Health officials say the Bundibugyo strain is especially difficult to fight because there is no approved vaccine or specific treatment for it, although clinical trials of candidate vaccines are under way in Congo.",
+    "The response has also been hampered by violence and mistrust. The Congolese state news agency ACP reported that seven young people were arrested after an attempt to set fire to the Sainte Josephine Batika medical centre in Beni, a city in North Kivu, and destroy medical equipment. The attack followed the death at the clinic of a man who had tested positive for Ebola, local media reported.",
+    "Health workers say fighting in the east remains a major obstacle to containing the virus. The World Health Organization has said transmission has been stopped in the affected provinces that are free of unrest, while conflict-hit Ituri and North Kivu continue to account for the overwhelming majority of cases. Thousands of patients have recovered, but hundreds remain in isolation or treatment centres.",
+    "Officials warn that the true scale of the outbreak may be larger than the confirmed figures, as insecurity and community resistance limit testing and contact tracing in some areas. Aid agencies have called for more funding and safe access for medical teams, saying that without sustained support the outbreak could continue into the new year. The government is expected to publish updated figures in the coming days as laboratories process new samples from the affected provinces."
+   ]
+  },
+  {
    "slug": "singapore-charges-megaspeed-illegal-nvidia-chip-server-transfers",
    "headline": "Singapore charges Megaspeed over $161.8m Nvidia chip server transfers",
    "category": "World",
