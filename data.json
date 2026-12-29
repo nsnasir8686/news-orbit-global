@@ -2,6 +2,23 @@
  "site": "News Orbit Global",
  "articles": [
   {
+   "slug": "us-expands-tesla-door-handle-probe-37-million-vehicles",
+   "headline": "US expands Tesla door handle probe to 3.7 million vehicles",
+   "category": "World",
+   "date": "2026-12-30",
+   "image": "images-us-expands-tesla-door-handle-probe-37-million-vehicles.jpg",
+   "summary": "The US auto safety regulator has widened its probe into Tesla's electronic door handles to nearly 3.7 million vehicles, after 34 complaints including 29 alleging occupants were trapped inside. The upgraded investigation could lead to a recall request.",
+   "body": [
+    "The United States automobile safety regulator has expanded its investigation into Tesla over concerns that the company's electronic door handles could fail and leave people trapped inside their vehicles. The National Highway Traffic Safety Administration (NHTSA) said on Monday it had upgraded its preliminary evaluation, first launched in September 2025 covering 174,000 Model Y vehicles, to a more advanced stage of investigation known as an engineering analysis, Reuters and Al Jazeera reported.",
+    "The probe now covers nearly 3.7 million Teslas on US roads, spanning the Model S, Model X, Model 3, Model Y and Cybertruck. It applies to vehicles fitted with electronic exterior door handles that have no externally accessible mechanical override. According to other reports, the expanded scope reaches back to models built as early as 2013, meaning almost every Tesla sold in the United States is now covered by the investigation.",
+    "NHTSA said it has received 34 complaints about inoperative door handles, 29 of which allege that occupants were trapped inside their vehicles. That is up from 23 complaints and 22 alleged entrapments when the preliminary evaluation was opened last year. The original complaints centred on 2021 Model Y vehicles whose electronic handles could stop working when the car's 12-volt battery lost power, potentially preventing people from entering or leaving the vehicle.",
+    "The regulator explained the technical risk in its filing. When the high-voltage system is powered down, the door latches and handles run solely on the 12-volt battery. If that battery loses power, owners cannot get into the vehicle unless they supply external power to the jump-start leads. Safety advocates have long warned that flush electronic handles, while sleek in design, can become a hazard in emergencies if power is lost or systems fail.",
+    "An engineering analysis is generally the last step before regulators decide whether to seek a recall. The widened probe therefore raises the prospect of a recall covering millions of vehicles, amid increasing global scrutiny of hidden electronic door handles. Tesla's own incident figures in the filing were marked confidential, and the company has not publicly detailed how many similar reports it has received directly from owners.",
+    "The investigation is the latest regulatory challenge for Tesla, which has faced repeated scrutiny over vehicle safety features in recent years. For owners, the immediate question is whether the company will be required to change handle designs or add mechanical overrides to existing cars. NHTSA has not set a public deadline for completing the analysis, and Tesla will have the opportunity to respond as the engineering review proceeds.",
+    "— News Orbit Global"
+   ]
+  },
+  {
    "slug": "north-korea-kim-good-feelings-trump-condition-us-ties",
    "headline": "North Korea's Kim says he still has 'good feelings' for Trump, sets condition for US ties",
    "category": "World",
