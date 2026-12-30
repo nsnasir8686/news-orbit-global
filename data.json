@@ -2,6 +2,25 @@
  "site": "News Orbit Global",
  "articles": [
   {
+   "slug": "iranian-state-media-ai-video-threatening-trump-shooting",
+   "headline": "Iranian state media air AI video threatening Trump ahead of Soleimani anniversary",
+   "category": "World",
+   "date": "2026-12-31",
+   "image": "images-iranian-state-media-ai-video-threatening-trump-shooting.jpg",
+   "summary": "Iranian state media carried an apparently AI-produced video showing a masked figure stalking and shooting US President Donald Trump, released ahead of the January 3 anniversary of General Qasem Soleimani's killing, Reuters reported.",
+   "body": [
+    "Iranian state media on Wednesday carried a video showing US President Donald Trump being assassinated by a figure resembling an Iranian military man, the latest in a series of Iranian videos threatening Trump or his family, Reuters reported.",
+    "The video shows a masked figure resembling a member of the Iranian military stalking Trump at a golf venue, inside his residence and at the White House. Trump can see the masked man but he appears to be invisible to the Secret Service. The man finally shoots Trump inside a bathroom.",
+    "The video, which appeared to have been produced with artificial intelligence, was carried by the websites of Iran's state broadcaster IRIB and other news agencies. The Times of Israel also reported the release, citing the same footage.",
+    "News agencies linked to Iran's government have released several propaganda videos threatening Trump and members of his family, including First Lady Melania Trump and their son Barron Trump. The agencies said the latest video was being released ahead of the anniversary of the killing of Iran's top general, Qasem Soleimani, in a US drone strike on January 3, 2020.",
+    "Soleimani, who commanded the Quds Force of Iran's Islamic Revolutionary Guard Corps, was killed near Baghdad airport in a strike ordered by Trump during his first term. Iran has repeatedly vowed revenge for his death, and the anniversary each January is marked by official commemorations and renewed threats against US officials.",
+    "The White House did not immediately respond to a Reuters request for comment about the latest video. There was no immediate indication of any change to Trump's public schedule or security arrangements.",
+    "The release comes at a moment of sharply raised tensions between Washington and Tehran, with the two sides exchanging warnings over Iran's regional activities and its nuclear programme, and with US forces active in several theatres in the region. Iranian state media have increasingly used AI-generated imagery in such propaganda material, blurring the line between symbolic messaging and direct threats against named foreign leaders.",
+    "Analysts say the videos are aimed both at a domestic audience, to signal resolve ahead of the Soleimani anniversary, and at Washington, as a form of psychological pressure. Previous Iranian threats against Trump have drawn US warnings that any attack on American officials would bring severe consequences, though Tehran has generally stopped short of claiming responsibility for any actual attempt.",
+    "Photo: Official presidential portrait of President Donald J. Trump, White House / Daniel Torok, public domain via Wikimedia Commons."
+   ]
+  },
+  {
    "slug": "google-hacker-stole-gemini-4-code-christmas-intrusion",
    "headline": "Hacker stole Google Gemini 4 AI code in Christmas intrusion, company says",
    "category": "World",
