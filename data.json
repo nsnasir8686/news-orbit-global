@@ -2,6 +2,41 @@
  "site": "News Orbit Global",
  "articles": [
   {
+   "slug": "india-petronet-lng-force-majeure-qatar-hormuz",
+   "headline": "India’s Petronet renews LNG force majeure as Qatar disruption persists",
+   "category": "World",
+   "date": "2026-12-31",
+   "image": "images-india-petronet-lng-force-majeure-qatar-hormuz.jpg",
+   "summary": "India’s biggest LNG importer Petronet LNG has renewed force majeure on gas supplies to major buyers GAIL, Indian Oil and Bharat Petroleum, saying QatarEnergy’s cargo-loading disruptions linked to regional hostilities and the Strait of Hormuz blockage lasted through December 31, Reuters reported.",
+   "body": [
+    "India’s biggest liquefied natural gas importer, Petronet LNG, said on Thursday it was renewing force majeure on gas supplies to major buyers because QatarEnergy’s cargo-loading disruptions, linked to regional hostilities and the Strait of Hormuz blockage, had lasted through December 31, Reuters reported. The move threatens to tighten LNG supplies for India, which relies on imports to meet a significant share of its gas demand.",
+    "Force majeure clauses allow companies to suspend or excuse obligations when unforeseeable events beyond their control, such as war or shipping disruptions, prevent them from performing. Petronet said the declaration covers customers including GAIL (India), Indian Oil Corporation and Bharat Petroleum Corporation under their respective gas sales and purchase agreements, effective December 31, 2026, according to a regulatory filing cited by Indian media.",
+    "The Delhi-headquartered company also re-issued a force majeure notice to QatarEnergy in respect of its LNG tankers, citing the continuing hostilities and the Hormuz blockage. Petronet had first issued such a notice to QatarEnergy on March 2, 2026, after QatarEnergy declared force majeure on cargo loadings through December 31, 2026 in a letter dated March 3, 2026. Petronet informed stock exchanges of that declaration on March 5, 2026.",
+    "Crucially, Petronet said it has not yet received any communication from QatarEnergy on LNG volumes scheduled for loading from January 2027 under their annual delivery programme for contract year 2027. That silence leaves uncertainty over whether contracted cargoes will resume in the new year or whether the disruption will extend further, with no confirmed timeline for resolution.",
+    "The uncertainty follows Petronet’s disclosure on December 14 that QatarEnergy would slash its contracted LNG supplies by a third in 2027, following damage to its production facilities amid the continuing hostilities in West Asia. QatarEnergy has a long-term LNG supply agreement with Petronet that was extended in 2024 by another 20 years until 2048. Supplies under the agreement are allocated among GAIL (60 percent), Indian Oil (30 percent) and Bharat Petroleum (10 percent).",
+    "Petronet said it has been taking steps to mitigate the impact of the events by providing additional slots and regasification capacity to its various off-takers. However, the company said the material financial and operational impact of the ongoing events cannot be estimated at this point in time. Shares of Petronet LNG ended at 335.90 rupees on Thursday, down 0.25 rupees, or 0.074 percent, on the BSE, CNBC TV18 reported.",
+    "The renewed declarations underline how the Strait of Hormuz blockage continues to ripple through Asian energy markets, squeezing one of the world’s largest LNG importers and its biggest state-run gas buyers at the start of a new contract year. Analysts will watch for any word from QatarEnergy on January loadings, which will signal whether supplies can normalise or whether India must seek costlier spot cargoes to fill the gap."
+   ]
+  },
+  {
+   "slug": "anthropic-foils-hacking-attempts-google-gemini-code-theft",
+   "headline": "Anthropic foils hacking attempts as Google Gemini code theft widens AI security alarm",
+   "category": "World",
+   "date": "2026-12-31",
+   "image": "images-anthropic-foils-hacking-attempts-google-gemini-code-theft.jpg",
+   "summary": "Anthropic detected and blocked attempts to break into its systems around the same time an attacker stole code from Google's Gemini models, with no indication anything was taken, Reuters reported.",
+   "body": [
+    "Anthropic detected and foiled attempts to break into its systems around the same time an attacker stole code from Google's Gemini AI models, Reuters reported, citing a person familiar with the matter. The disclosure suggests the effort to steal sensitive artificial intelligence data in late December was broader than previously known, reaching at least two of the leading American AI companies within days of each other.",
+    "According to the source, Anthropic has no indication that anything was stolen in the attempts against it. The company found no impact to its source code, customer or employee data, models or model weights. Reuters could not establish whether the same actor was responsible for both the intrusion at Google and the attempted break-in at Anthropic, and the timing and method of the Anthropic attempts were not detailed.",
+    "After Reuters published its story, Anthropic chief executive Dario Amodei publicly confirmed that his firm had dodged a hacking campaign, while warning that its security needed to be far stronger. \"We have avoided being compromised by this week's attacks, but who resists an attack and who falls prey to one can involve a lot of luck,\" Amodei said on the social media site X, in remarks also carried by Channel News Asia and other outlets republishing the Reuters report.",
+    "The Anthropic attempts came to light a day after Google disclosed its own breach. On Tuesday, Alphabet unit Google said in a blog post that an attacker on December 24 and 25 stole software code from two of its recently released AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. Experts described it as the first disclosed theft of AI technology from a major Silicon Valley firm, a milestone that underlined how valuable model code has become as a target.",
+    "Google has not detailed the scope of what was taken. In a disclosure to the US Securities and Exchange Commission, filed under rules for material cybersecurity incidents, Alphabet said it found no signs of model tampering, insider involvement, or unauthorized access to customer, user or training data. Google said it was cooperating with law enforcement efforts to identify who was responsible, and that it was aware of other attempts to steal AI-related data — a remark that now appears to align with what Anthropic experienced.",
+    "The two incidents were not isolated. Google's disclosure came two days after French AI company Mistral said it had suffered a \"security incident\" affecting its testing environments. Taken together, the three episodes in the final days of December point to a coordinated or at least simultaneous wave of interest in the inner workings of frontier AI systems, even if investigators have not publicly linked the cases to a single actor.",
+    "Security experts told Reuters that news of breaches or break-in attempts at other AI companies was only a matter of time. The code and weights behind large models represent years of research and enormous computing investment, making them attractive targets for rivals and state-backed groups alike. Anthropic itself had warned earlier in December that no developer of the most powerful AI models is secured strongly enough against the most sophisticated attackers.",
+    "For the industry, the immediate question is how much was actually lost at Google and whether the stolen Gemini code could help a competitor replicate capabilities that took vast resources to build. For Anthropic, Amodei's warning frames the issue differently: surviving this round may have owed something to luck, and the company now faces pressure to show that its defences, rather than chance, will decide the next attempt. With law enforcement involved and other firms on alert, further disclosures may yet emerge in the new year."
+   ]
+  },
+  {
    "slug": "china-passes-financial-law-tighten-oversight-85-trillion-sector",
    "headline": "China passes financial law to tighten oversight of $85 trillion sector",
    "category": "World",
