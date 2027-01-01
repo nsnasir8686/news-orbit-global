@@ -2,6 +2,24 @@
  "site": "News Orbit Global",
  "articles": [
   {
+   "slug": "france-passport-id-portal-suspended-data-breach",
+   "headline": "France shuts passport and ID portal after data breach",
+   "category": "World",
+   "date": "2027-01-01",
+   "image": "images-france-passport-id-portal-suspended-data-breach.jpg",
+   "summary": "France has suspended the France Titres online portal for ID cards, passports and driving licences after a confirmed data breach, as a hacker claims to have stolen 120.4 million rows of data and 70,000 document scans.",
+   "body": [
+    "France has suspended its online portal for identity cards, passports and driving licences after a data breach compromised personal information held by the service, the interior ministry said on Thursday.",
+    "The France Titres website, run by the ANTS agency that issues secure documents, was pulled offline and its services temporarily halted as a precautionary measure. The ministry said a data breach was confirmed late on Thursday morning, with personal data from France Titres' online services appearing to have been compromised.",
+    "Interior Minister Laurent Nunez had earlier in the day said the website was taken offline after a breach of the France Titres system. The agency learned of the security incident on Wednesday, 30 December, and first closed the driving licence application service that evening before suspending all online services the next day.",
+    "According to the data breach alert site FrenchBreaches, a hacker claimed to have stolen 120.4 million rows of data from the driving licence management system and to possess 70,000 scans of national identity cards and passports. Those figures are the hacker's claims and have not been confirmed by the French authorities, who have not yet said how many people are affected or exactly what personal data was taken.",
+    "The shutdown comes amid what Prime Minister Sebastien Lecornu described on Wednesday as an unprecedented wave of AI-powered cyberattacks, after a hacker brought down the website of the national parliament. Other government services, including the tax office website, were also taken offline as a precaution, with some expected to remain unavailable until 4 January.",
+    "It is the second major breach at the same portal this year. In April, hackers stole data relating to nearly 12 million people, and a 15-year-old suspected of being behind that attack was arrested and remanded in custody. Paris prosecutors have joined several recent cyberattack cases into a single investigation.",
+    "The interior ministry said users do not need to take any action for now, but should be very careful with texts, calls and emails appearing to come from France Titres, as stolen data could be used for phishing. Affected people and the data protection authority, CNIL, will be informed once more is known, the ministry said.",
+    "France's national cybersecurity agency ANSSI has been alerted, and France Titres is to report the incident to the Paris public prosecutor so an investigation can be opened. The ministry has not given a fixed date for the portal to reopen, saying services will return gradually once the necessary security conditions are met. France 24 reported the minister as saying the site would remain offline until Monday."
+   ]
+  },
+  {
    "slug": "bangladesh-crackdown-15000-arrest-list-58-districts",
    "headline": "15,000 on arrest list as Bangladesh launches 15-day crackdown in 58 districts",
    "category": "Bangladesh",
